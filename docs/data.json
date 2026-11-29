@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-11-28T15:55:13.573990+00:00",
-  "eurUsd": 1.0929,
+  "lastUpdated": "2026-11-29T15:57:22.630360+00:00",
+  "eurUsd": 1.093,
   "prices": {
-    "BTC-USD": 54326.0,
-    "ETC-USD": 5.24,
-    "FLR-USD": 0.004594,
+    "BTC-USD": 54795.0,
+    "ETC-USD": 5.25,
+    "FLR-USD": 0.004574,
     "EXI2.DE": 109.52,
-    "MRVL": 172.641596,
+    "MRVL": 172.625801,
     "DFEN.DE": 55.03,
-    "NVDA": 186.485497,
+    "NVDA": 186.468435,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 357.32,
-    "pnl": -41.35,
-    "pnlPct": -10.37
+    "totalCurrent": 358.14,
+    "pnl": -40.53,
+    "pnlPct": -10.17
   },
   "history": [
-    {
-      "date": "2026-10-30",
-      "total": 386.75,
-      "pnl": -11.92,
-      "pct": -2.99
-    },
     {
       "date": "2026-10-31",
       "total": 386.58,
@@ -197,325 +191,154 @@
       "total": 357.32,
       "pnl": -41.35,
       "pct": -10.37
+    },
+    {
+      "date": "2026-11-29",
+      "total": 358.14,
+      "pnl": -40.53,
+      "pct": -10.17
     }
   ],
   "news": [
     {
-      "title": "History Says the Smartest Investing Move Is Also the Easiest. Here's Why.",
-      "link": "https://www.fool.com/investing/2026/11/28/history-says-the-smartest-investing-move-is-also-the-easiest-heres-why/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
-      "link": "https://www.fool.com/investing/2026/11/28/prediction-palantir-and-nvidia-will-be-worth-this-much-by-year-end-2027-hint-only-1-is-a-buy/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Dell Stock Shrugged Off the Nvidia Shipment Pause Reports and Jumped 6.7%",
-      "link": "https://247wallst.com/investing/2026/11/28/dell-stock-shrugged-off-the-nvidia-shipment-pause-reports-and-jumped-6-7/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Donald Trump urges Nvidia to rehire former CEO Jensen Huang",
-      "link": "https://www.euronews.com/2026/11/23/donald-trump-urges-nvidia-to-rehire-former-ceo-jensen-huang?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously",
-      "link": "https://www.fool.com/investing/2026/11/28/we-may-be-witnessing-wall-street-2-biggest-bubbles-bursting-simultaneously/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "A New Catalyst for Coinbase?",
-      "link": "https://www.fool.com/investing/2026/11/28/a-new-catalyst-for-coinbase/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
-      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-what-to-do.html?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Carnival's Comeback From Pandemic Debt Is Nearly Complete",
-      "link": "https://www.fool.com/investing/2026/11/28/carnival-comeback-from-pandemic-debt-is-nearly-complete/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "This Dividend King Has Raised Its Payout 54 Straight Years. It's My Top Pick for December.",
-      "link": "https://www.fool.com/investing/2026/11/28/this-dividend-king-has-raised-its-payout-54-straight-years-its-my-top-pick-for-december/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "What Is a Business Development Company? Ares Capital, the Largest Publicly Traded One, Yields About 10%.",
-      "link": "https://www.fool.com/investing/2026/11/28/what-is-a-business-development-company-ares-capital-the-largest-publicly-traded-one-yields-about-10/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Got $1,400? This 17%-Yielding Dividend Stock Could Pay for Your Netflix Subscription.",
-      "link": "https://www.fool.com/investing/2026/11/28/got-usd1-400-this-17-yielding-dividend-stock-could-pay-for-your-netflix-subscription/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Meet the Consumer Stock That Turned $10,000 Into $20,600 in 2026. Here's Why I'd Still Buy It.",
-      "link": "https://www.fool.com/investing/2026/11/28/meet-the-consumer-stock-that-turned-usd10-000-into-usd20-600-in-2026-here-s-why-i-d-still-buy-it/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Is Microsoft Office's Moat In Trouble?",
-      "link": "https://www.fool.com/investing/2026/11/28/is-microsoft-office-s-moat-in-trouble/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Ice Cube Is Taking the BIG3 Public — and He Wants You to Own a Piece",
-      "link": "https://www.fool.com/investing/2026/11/28/ice-cube-is-taking-the-big3-public-and-he-wants-you-to-own-a-piece/?.tsrc=rss",
-      "date": "2026-11-28",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-11-29": {
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
       "date": "2026-11-29",
-      "steps": 4937,
-      "resting_hr": 51,
-      "body_battery": 52,
-      "avg_stress": 28,
-      "sleep": {
-        "total_min": 360,
-        "deep_min": 160,
-        "light_min": 191,
-        "rem_min": 9,
-        "awake_min": 60,
-        "score": 54,
-        "start": 1795915860000,
-        "end": 1795941060000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-11-29 11:47:00",
-          "duration_s": 2764,
-          "distance_m": 0.0,
-          "calories": 320,
-          "avg_hr": 121,
-          "max_hr": 173,
-          "avg_speed": 0.0
-        }
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
       ]
     },
-    "2026-11-28": {
+    {
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
       "date": "2026-11-28",
-      "steps": 3259,
-      "resting_hr": 57,
-      "body_battery": 5,
-      "avg_stress": 58,
-      "sleep": {
-        "total_min": 221,
-        "deep_min": 57,
-        "light_min": 164,
-        "rem_min": 0,
-        "awake_min": 37,
-        "score": 28,
-        "start": 1795840680000,
-        "end": 1795856160000
-      },
-      "activities": []
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
     },
-    "2026-11-27": {
+    {
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "date": "2026-11-28",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
+    },
+    {
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "date": "2026-11-28",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
+    },
+    {
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "date": "2026-11-28",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
+    },
+    {
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "date": "2026-11-28",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
+    },
+    {
+      "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
+      "link": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
       "date": "2026-11-27",
-      "steps": 10301,
-      "resting_hr": 54,
-      "body_battery": 52,
-      "avg_stress": 44,
-      "sleep": {
-        "total_min": 434,
-        "deep_min": 93,
-        "light_min": 315,
-        "rem_min": 26,
-        "awake_min": 58,
-        "score": 51,
-        "start": 1795737780000,
-        "end": 1795767300000
-      },
-      "activities": []
-    },
-    "2026-11-26": {
-      "date": "2026-11-26",
-      "steps": 11718,
-      "resting_hr": 54,
-      "body_battery": 22,
-      "avg_stress": 56,
-      "sleep": {
-        "total_min": 238,
-        "deep_min": 62,
-        "light_min": 176,
-        "rem_min": 0,
-        "awake_min": 2,
-        "score": 31,
-        "start": 1795657260000,
-        "end": 1795671660000
-      },
-      "activities": [
-        {
-          "type": "lap_swimming",
-          "name": "Pool Swim",
-          "start": "2026-11-26 10:38:36",
-          "duration_s": 4344,
-          "distance_m": 1800.0,
-          "calories": 521,
-          "avg_hr": 78,
-          "max_hr": 78,
-          "avg_speed": 0.84
-        }
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
       ]
     },
-    "2026-11-25": {
-      "date": "2026-11-25",
-      "steps": 14940,
-      "resting_hr": 53,
-      "body_battery": 53,
-      "avg_stress": 46,
-      "sleep": {
-        "total_min": 335,
-        "deep_min": 102,
-        "light_min": 233,
-        "rem_min": 0,
-        "awake_min": 84,
-        "score": 44,
-        "start": 1795562940000,
-        "end": 1795588080000
-      },
-      "activities": []
-    },
-    "2026-11-24": {
-      "date": "2026-11-24",
-      "steps": 13671,
-      "resting_hr": 51,
-      "body_battery": 58,
-      "avg_stress": 38,
-      "sleep": {
-        "total_min": 395,
-        "deep_min": 71,
-        "light_min": 257,
-        "rem_min": 67,
-        "awake_min": 11,
-        "score": 75,
-        "start": 1795476960000,
-        "end": 1795501320000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-11-24 17:50:27",
-          "duration_s": 4529,
-          "distance_m": 0.0,
-          "calories": 426,
-          "avg_hr": 115,
-          "max_hr": 164,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
+      "link": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
+      "date": "2026-11-27",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
       ]
     },
-    "2026-11-23": {
-      "date": "2026-11-23",
-      "steps": 16497,
-      "resting_hr": 50,
-      "body_battery": 74,
-      "avg_stress": 36,
-      "sleep": {
-        "total_min": 559,
-        "deep_min": 94,
-        "light_min": 378,
-        "rem_min": 87,
-        "awake_min": 102,
-        "score": 57,
-        "start": 1795380540000,
-        "end": 1795420200000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-11-23 12:56:10",
-          "duration_s": 3848,
-          "distance_m": 0.0,
-          "calories": 294,
-          "avg_hr": 103,
-          "max_hr": 171,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
+      "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
+      "date": "2026-11-27",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
+    },
+    {
+      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
+      "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
+      "date": "2026-11-27",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
+    },
+    {
+      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
+      "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
+      "date": "2026-11-27",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
+    },
+    {
+      "title": "Injective asks SEC to allow order books for tokenized stock trading",
+      "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
+      "date": "2026-11-27",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
+    },
+    {
+      "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
+      "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
+      "date": "2026-11-27",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
+      ]
+    },
+    {
+      "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
+      "link": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
+      "date": "2026-11-27",
+      "source": "CoinDesk",
+      "tickers": [
+        "BTC-USD",
+        "ETC-USD"
       ]
     }
-  },
-  "garmin_updated": "2026-11-29"
+  ]
 }
