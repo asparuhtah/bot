@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-28T23:25+02:00",
-  "eurusd": 1.0929,
+  "updated": "2026-11-29T04:34+02:00",
+  "eurusd": 1.0932,
   "eurusd_src": "kraken",
   "totals": {
     "crypto": 87.73,
-    "stocks": 370.35,
+    "stocks": 370.34,
     "cash": 337.16,
     "invested": 494.17,
-    "value_invested": 458.08,
-    "total": 795.24,
-    "pnl": -36.09,
-    "pnl_pct": -7.3
+    "value_invested": 458.07,
+    "total": 795.23,
+    "pnl": -36.1,
+    "pnl_pct": -7.31
   },
   "plan": {
     "summary": {
-      "total": 795.24,
+      "total": 795.23,
       "buckets": {
         "safe": {
           "value": 337.16,
@@ -31,7 +31,7 @@
           "dev_pp": -17.7
         },
         "risky": {
-          "value": 201.31,
+          "value": 201.3,
           "invested": 240.17,
           "pct": 25.3,
           "target_pct": 20.0,
@@ -48,16 +48,16 @@
       "asset": "BTC",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": 59269.0,
+      "price": 59267.0,
       "ccy": "USD",
-      "price_eur": 54145.0,
+      "price_eur": 54144.0,
       "qty": 0.00162035,
       "value_eur": 87.73,
       "invested_eur": 99.61,
       "pnl_eur": -11.88,
       "pnl_pct": -11.92,
-      "chg_day_pct": -0.11,
-      "updated": "2026-11-28T23:25+02:00",
+      "chg_day_pct": -0.0,
+      "updated": "2026-11-29T04:34+02:00",
       "src": "coingecko",
       "stale": false
     },
@@ -73,8 +73,8 @@
       "invested_eur": 164.0,
       "pnl_eur": 1.46,
       "pnl_pct": 0.89,
-      "chg_day_pct": 0.61,
-      "updated": "2026-11-28T23:25+02:00",
+      "chg_day_pct": 0.0,
+      "updated": "2026-11-29T04:34+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -90,8 +90,8 @@
       "invested_eur": 50.0,
       "pnl_eur": 2.39,
       "pnl_pct": 4.77,
-      "chg_day_pct": -0.16,
-      "updated": "2026-11-28T23:25+02:00",
+      "chg_day_pct": 0.0,
+      "updated": "2026-11-29T04:34+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -108,7 +108,7 @@
       "pnl_eur": -1.08,
       "pnl_pct": -2.7,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-28T23:25+02:00",
+      "updated": "2026-11-29T04:34+02:00",
       "src": "manual",
       "stale": false
     },
@@ -118,14 +118,14 @@
       "group": "stocks",
       "price": 150.490005,
       "ccy": "USD",
-      "price_eur": 137.704173,
+      "price_eur": 137.662604,
       "qty": 0.35179452,
-      "value_eur": 48.44,
+      "value_eur": 48.43,
       "invested_eur": 68.54,
-      "pnl_eur": -20.1,
-      "pnl_pct": -29.32,
-      "chg_day_pct": 2.6,
-      "updated": "2026-11-28T23:25+02:00",
+      "pnl_eur": -20.11,
+      "pnl_pct": -29.34,
+      "chg_day_pct": 0.0,
+      "updated": "2026-11-29T04:34+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -135,14 +135,14 @@
       "group": "stocks",
       "price": 140.539993,
       "ccy": "USD",
-      "price_eur": 128.599527,
+      "price_eur": 128.560707,
       "qty": 0.16745366,
       "value_eur": 21.53,
       "invested_eur": 22.02,
       "pnl_eur": -0.49,
-      "pnl_pct": -2.2,
-      "chg_day_pct": 4.04,
-      "updated": "2026-11-28T23:25+02:00",
+      "pnl_pct": -2.23,
+      "chg_day_pct": 0.0,
+      "updated": "2026-11-29T04:34+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -158,8 +158,8 @@
       "invested_eur": 50.0,
       "pnl_eur": -6.39,
       "pnl_pct": -12.79,
-      "chg_day_pct": 0.76,
-      "updated": "2026-11-28T23:25+02:00",
+      "chg_day_pct": 0.0,
+      "updated": "2026-11-29T04:34+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -176,7 +176,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-28T23:25+02:00",
+      "updated": "2026-11-29T04:34+02:00",
       "src": "manual",
       "stale": false
     },
@@ -193,7 +193,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-28T23:25+02:00",
+      "updated": "2026-11-29T04:34+02:00",
       "src": "manual",
       "stale": false
     }
