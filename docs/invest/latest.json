@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-29T21:07+02:00",
-  "eurusd": 1.0932,
+  "updated": "2026-11-30T03:24+02:00",
+  "eurusd": 1.0912,
   "eurusd_src": "kraken",
   "totals": {
-    "crypto": 89.79,
-    "stocks": 370.34,
+    "crypto": 89.4,
+    "stocks": 370.47,
     "cash": 337.16,
     "invested": 494.17,
-    "value_invested": 460.13,
-    "total": 797.29,
-    "pnl": -34.04,
-    "pnl_pct": -6.89
+    "value_invested": 459.87,
+    "total": 797.03,
+    "pnl": -34.3,
+    "pnl_pct": -6.94
   },
   "plan": {
     "summary": {
-      "total": 797.29,
+      "total": 797.03,
       "buckets": {
         "safe": {
           "value": 337.16,
@@ -31,12 +31,12 @@
           "dev_pp": -17.8
         },
         "risky": {
-          "value": 203.36,
+          "value": 203.1,
           "invested": 240.17,
           "pct": 25.5,
           "target_pct": 20.0,
           "dev_pp": 5.5,
-          "drawdown_pct": -15.3
+          "drawdown_pct": -15.4
         }
       }
     },
@@ -48,16 +48,16 @@
       "asset": "BTC",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": 60615.0,
+      "price": 60218.0,
       "ccy": "USD",
-      "price_eur": 55417.0,
+      "price_eur": 55176.0,
       "qty": 0.00162035,
-      "value_eur": 89.79,
+      "value_eur": 89.4,
       "invested_eur": 99.61,
-      "pnl_eur": -9.82,
-      "pnl_pct": -9.85,
-      "chg_day_pct": 2.27,
-      "updated": "2026-11-29T21:07+02:00",
+      "pnl_eur": -10.21,
+      "pnl_pct": -10.25,
+      "chg_day_pct": -0.65,
+      "updated": "2026-11-30T03:24+02:00",
       "src": "coingecko",
       "stale": false
     },
@@ -74,7 +74,7 @@
       "pnl_eur": 1.46,
       "pnl_pct": 0.89,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-29T21:07+02:00",
+      "updated": "2026-11-30T03:24+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -91,7 +91,7 @@
       "pnl_eur": 2.39,
       "pnl_pct": 4.77,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-29T21:07+02:00",
+      "updated": "2026-11-30T03:24+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -108,7 +108,7 @@
       "pnl_eur": -1.08,
       "pnl_pct": -2.7,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-29T21:07+02:00",
+      "updated": "2026-11-30T03:24+02:00",
       "src": "manual",
       "stale": false
     },
@@ -118,14 +118,14 @@
       "group": "stocks",
       "price": 150.490005,
       "ccy": "USD",
-      "price_eur": 137.661345,
+      "price_eur": 137.90734,
       "qty": 0.35179452,
-      "value_eur": 48.43,
+      "value_eur": 48.52,
       "invested_eur": 68.54,
-      "pnl_eur": -20.11,
-      "pnl_pct": -29.34,
+      "pnl_eur": -20.02,
+      "pnl_pct": -29.22,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-29T21:07+02:00",
+      "updated": "2026-11-30T03:24+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -135,14 +135,14 @@
       "group": "stocks",
       "price": 140.539993,
       "ccy": "USD",
-      "price_eur": 128.559531,
+      "price_eur": 128.789261,
       "qty": 0.16745366,
-      "value_eur": 21.53,
+      "value_eur": 21.57,
       "invested_eur": 22.02,
-      "pnl_eur": -0.49,
-      "pnl_pct": -2.24,
+      "pnl_eur": -0.45,
+      "pnl_pct": -2.06,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-29T21:07+02:00",
+      "updated": "2026-11-30T03:24+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -159,7 +159,7 @@
       "pnl_eur": -6.39,
       "pnl_pct": -12.79,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-29T21:07+02:00",
+      "updated": "2026-11-30T03:24+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -176,7 +176,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-29T21:07+02:00",
+      "updated": "2026-11-30T03:24+02:00",
       "src": "manual",
       "stale": false
     },
@@ -193,7 +193,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "chg_day_pct": 0.0,
-      "updated": "2026-11-29T21:07+02:00",
+      "updated": "2026-11-30T03:24+02:00",
       "src": "manual",
       "stale": false
     }
