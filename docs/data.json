@@ -340,5 +340,158 @@
         "NVDA"
       ]
     }
-  ]
+  ],
+  "garmin": {
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "steps": 0,
+      "resting_hr": null,
+      "body_battery": null,
+      "avg_stress": null,
+      "sleep": {
+        "total_min": 0,
+        "deep_min": 0,
+        "light_min": 0,
+        "rem_min": 0,
+        "awake_min": 0,
+        "score": null,
+        "start": null,
+        "end": null
+      },
+      "activities": []
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "steps": 2679,
+      "resting_hr": 56,
+      "body_battery": 46,
+      "avg_stress": 27,
+      "sleep": {
+        "total_min": 417,
+        "deep_min": 117,
+        "light_min": 245,
+        "rem_min": 55,
+        "awake_min": 55,
+        "score": 66,
+        "start": 1796078280000,
+        "end": 1796106600000
+      },
+      "activities": []
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "steps": 12033,
+      "resting_hr": 57,
+      "body_battery": 22,
+      "avg_stress": 48,
+      "sleep": {
+        "total_min": 339,
+        "deep_min": 120,
+        "light_min": 212,
+        "rem_min": 7,
+        "awake_min": 58,
+        "score": 41,
+        "start": 1796010900000,
+        "end": 1796034720000
+      },
+      "activities": []
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "steps": 7605,
+      "resting_hr": 51,
+      "body_battery": 52,
+      "avg_stress": 46,
+      "sleep": {
+        "total_min": 360,
+        "deep_min": 160,
+        "light_min": 191,
+        "rem_min": 9,
+        "awake_min": 60,
+        "score": 54,
+        "start": 1795915860000,
+        "end": 1795941060000
+      },
+      "activities": [
+        {
+          "type": "strength_training",
+          "name": "Strength",
+          "start": "2026-11-29 11:47:00",
+          "duration_s": 2764,
+          "distance_m": 0.0,
+          "calories": 320,
+          "avg_hr": 121,
+          "max_hr": 173,
+          "avg_speed": 0.0
+        }
+      ]
+    },
+    "2026-11-28": {
+      "date": "2026-11-28",
+      "steps": 3259,
+      "resting_hr": 57,
+      "body_battery": 5,
+      "avg_stress": 58,
+      "sleep": {
+        "total_min": 221,
+        "deep_min": 57,
+        "light_min": 164,
+        "rem_min": 0,
+        "awake_min": 37,
+        "score": 28,
+        "start": 1795840680000,
+        "end": 1795856160000
+      },
+      "activities": []
+    },
+    "2026-11-27": {
+      "date": "2026-11-27",
+      "steps": 10301,
+      "resting_hr": 54,
+      "body_battery": 52,
+      "avg_stress": 44,
+      "sleep": {
+        "total_min": 434,
+        "deep_min": 93,
+        "light_min": 315,
+        "rem_min": 26,
+        "awake_min": 58,
+        "score": 51,
+        "start": 1795737780000,
+        "end": 1795767300000
+      },
+      "activities": []
+    },
+    "2026-11-26": {
+      "date": "2026-11-26",
+      "steps": 11718,
+      "resting_hr": 54,
+      "body_battery": 22,
+      "avg_stress": 56,
+      "sleep": {
+        "total_min": 238,
+        "deep_min": 62,
+        "light_min": 176,
+        "rem_min": 0,
+        "awake_min": 2,
+        "score": 31,
+        "start": 1795657260000,
+        "end": 1795671660000
+      },
+      "activities": [
+        {
+          "type": "lap_swimming",
+          "name": "Pool Swim",
+          "start": "2026-11-26 10:38:36",
+          "duration_s": 4344,
+          "distance_m": 1800.0,
+          "calories": 521,
+          "avg_hr": 78,
+          "max_hr": 78,
+          "avg_speed": 0.84
+        }
+      ]
+    }
+  },
+  "garmin_updated": "2026-12-02"
 }
