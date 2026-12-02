@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-11-30T19:52:44.867626+00:00",
-  "eurUsd": 1.0887,
+  "lastUpdated": "2026-12-02T03:51:21.882666+00:00",
+  "eurUsd": 1.0853,
   "prices": {
-    "BTC-USD": 53328.0,
-    "ETC-USD": 5.18,
-    "FLR-USD": 0.004456,
+    "BTC-USD": 55045.0,
+    "ETC-USD": 5.24,
+    "FLR-USD": 0.004479,
     "EXI2.DE": 109.52,
-    "MRVL": 173.307615,
+    "MRVL": 173.850548,
     "DFEN.DE": 55.03,
-    "NVDA": 187.204923,
+    "NVDA": 187.791394,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 355.72,
-    "pnl": -42.95,
-    "pnlPct": -10.77
+    "totalCurrent": 359.26,
+    "pnl": -39.41,
+    "pnlPct": -9.89
   },
   "history": [
-    {
-      "date": "2026-11-01",
-      "total": 387.42,
-      "pnl": -11.25,
-      "pct": -2.82
-    },
     {
       "date": "2026-11-02",
       "total": 385.41,
@@ -197,301 +191,154 @@
       "total": 355.72,
       "pnl": -42.95,
       "pct": -10.77
+    },
+    {
+      "date": "2026-12-02",
+      "total": 359.26,
+      "pnl": -39.41,
+      "pct": -9.89
     }
   ],
   "news": [
     {
-      "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
-      "link": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Equity rally faces a credit market test as AI spreads widen",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-rally-faces-credit-market-194159317.html?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Weighs Sweeping Board Shake-Up Following Jensen Huang’s Reinstatement: Report",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/11/63722574/nvidia-board-shakeup-huang-return?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Is Nvidia a Bargain Buy for Less Than $150? Here's My Honest Take.",
-      "link": "https://www.fool.com/investing/2026/11/30/is-nvidia-a-bargain-buy-for-less-than-usd150-here-s-my-honest-take/?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Strengthens Export Controls Before Congressional Grilling",
-      "link": "https://finance.yahoo.com/m/f77f8177-77d3-3b94-a55a-d9f2695e3282/nvidia-strengthens-export.html?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "BBB Foods Is Building an Aldi-Style Discount Chain Across Mexico",
-      "link": "https://www.fool.com/investing/2026/11/30/bbb-foods-is-building-an-aldi-style-discount-chain-across-mexico/?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Stock Market Today: Dow Up, Anthropic Soars As Dario Amodei Says This; Cyber Play Offers Entry (Live Coverage)",
-      "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Prediction: Nvidia Will Beat the S&P 500 Again in 2027. Here’s the Math",
-      "link": "https://www.fool.com/investing/2026/11/30/prediction-nvidia-will-beat-the-sp-500-again-in-2027-heres-the-math/?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Not Anthropic. Not Nvidia. The $1,100 Industrial Stock That Builds the Data Centers Both of Them Can’t Live Without.",
-      "link": "https://www.fool.com/investing/2026/11/30/not-anthropic-not-nvidia-the-usd1-100-industrial-stock-that-builds-the-data-centers-both-of-them-can-t-live-without/?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Trump's Nvidia Connections Run Deeper Than Stock Holdings. Report Shows Financial Links His Family With The AI Giant.",
-      "link": "https://www.ibtimes.com/trump-nvidia-ties-sons-businesses-investigation-3810313?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "SCHD Just Became the Largest Dividend ETF. Here’s Where $500 a Month Could Take You in 20 Years.",
-      "link": "https://www.fool.com/investing/2026/11/30/schd-just-became-the-largest-dividend-etf-here-s-where-usd500-a-month-could-take-you-in-20-years/?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Palantir Technologies Stock: Is It a Buy at Less Than $175?",
-      "link": "https://www.fool.com/investing/2026/11/30/palantir-technologies-stock-is-it-a-buy-at-less-than-175/?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Why Retail Investors Are Watching ICBC Stock In China’s State Backed Rebound",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-retail-investors-watching-icbc-191152344.html?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Why Signet Jewelers Stock Was Moving Higher Today",
-      "link": "https://www.fool.com/investing/2026/11/30/why-signet-jewelers-stock-was-moving-higher-today/?.tsrc=rss",
-      "date": "2026-11-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-02": {
+      "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
       "date": "2026-12-02",
-      "steps": 0,
-      "resting_hr": null,
-      "body_battery": null,
-      "avg_stress": null,
-      "sleep": {
-        "total_min": 0,
-        "deep_min": 0,
-        "light_min": 0,
-        "rem_min": 0,
-        "awake_min": 0,
-        "score": null,
-        "start": null,
-        "end": null
-      },
-      "activities": []
-    },
-    "2026-12-01": {
-      "date": "2026-12-01",
-      "steps": 2679,
-      "resting_hr": 56,
-      "body_battery": 46,
-      "avg_stress": 27,
-      "sleep": {
-        "total_min": 417,
-        "deep_min": 117,
-        "light_min": 245,
-        "rem_min": 55,
-        "awake_min": 55,
-        "score": 66,
-        "start": 1796078280000,
-        "end": 1796106600000
-      },
-      "activities": []
-    },
-    "2026-11-30": {
-      "date": "2026-11-30",
-      "steps": 12033,
-      "resting_hr": 57,
-      "body_battery": 22,
-      "avg_stress": 48,
-      "sleep": {
-        "total_min": 339,
-        "deep_min": 120,
-        "light_min": 212,
-        "rem_min": 7,
-        "awake_min": 58,
-        "score": 41,
-        "start": 1796010900000,
-        "end": 1796034720000
-      },
-      "activities": []
-    },
-    "2026-11-29": {
-      "date": "2026-11-29",
-      "steps": 7605,
-      "resting_hr": 51,
-      "body_battery": 52,
-      "avg_stress": 46,
-      "sleep": {
-        "total_min": 360,
-        "deep_min": 160,
-        "light_min": 191,
-        "rem_min": 9,
-        "awake_min": 60,
-        "score": 54,
-        "start": 1795915860000,
-        "end": 1795941060000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-11-29 11:47:00",
-          "duration_s": 2764,
-          "distance_m": 0.0,
-          "calories": 320,
-          "avg_hr": 121,
-          "max_hr": 173,
-          "avg_speed": 0.0
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-11-28": {
-      "date": "2026-11-28",
-      "steps": 3259,
-      "resting_hr": 57,
-      "body_battery": 5,
-      "avg_stress": 58,
-      "sleep": {
-        "total_min": 221,
-        "deep_min": 57,
-        "light_min": 164,
-        "rem_min": 0,
-        "awake_min": 37,
-        "score": 28,
-        "start": 1795840680000,
-        "end": 1795856160000
-      },
-      "activities": []
+    {
+      "title": "Nasdaq, S&P 500 Futures Slip After Strong December Start, Markets Watch Huang’s Congress Testimony: BRK.B, CRDO, NLST, BB Stocks In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-s-and-p-500-futures-slip-after-strong-december-start-markets-watch-huang-s-congress-testimony-brk-b-crdo-nlst-bb-stocks-in-focus/cN5TPDIR9Yi?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-11-27": {
-      "date": "2026-11-27",
-      "steps": 10301,
-      "resting_hr": 54,
-      "body_battery": 52,
-      "avg_stress": 44,
-      "sleep": {
-        "total_min": 434,
-        "deep_min": 93,
-        "light_min": 315,
-        "rem_min": 26,
-        "awake_min": 58,
-        "score": 51,
-        "start": 1795737780000,
-        "end": 1795767300000
-      },
-      "activities": []
+    {
+      "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
+      "link": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-11-26": {
-      "date": "2026-11-26",
-      "steps": 11718,
-      "resting_hr": 54,
-      "body_battery": 22,
-      "avg_stress": 56,
-      "sleep": {
-        "total_min": 238,
-        "deep_min": 62,
-        "light_min": 176,
-        "rem_min": 0,
-        "awake_min": 2,
-        "score": 31,
-        "start": 1795657260000,
-        "end": 1795671660000
-      },
-      "activities": [
-        {
-          "type": "lap_swimming",
-          "name": "Pool Swim",
-          "start": "2026-11-26 10:38:36",
-          "duration_s": 4344,
-          "distance_m": 1800.0,
-          "calories": 521,
-          "avg_hr": 78,
-          "max_hr": 78,
-          "avg_speed": 0.84
-        }
+    {
+      "title": "Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031",
+      "link": "https://stocktwits.com/news-articles/markets/equity/marvell-ceo-calls-scale-up-and-scale-in-key-to-lumentum-deal-sees-11-b-in-additional-sales-by-2031/cN5TTpWR9YQ?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built",
+      "link": "https://beincrypto.com/ives-bullish-nvidia-ai-trade-huang/?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "U.S. stock futures steady after Wall St logs strong start to December",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014028920.html?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "What Marvell Technology (MRVL) Said on Its Q3 Earnings Call",
+      "link": "https://www.marketbeat.com/instant-alerts/transcript-what-marvell-technology-mrvl-said-on-its-q3-earnings-call-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "AI Stocks Correction Hits 37% as ‘Boring' Eurozone Banks Pull Ahead, Timmer Says",
+      "link": "https://beincrypto.com/ai-stocks-correction-eurozone-banks-timmer/?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "SharonAI (SHAZ) Just Went on a Monster Rally. Here’s What Happened",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sharonai-shaz-just-went-monster-022244110.html?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Cerebras Systems (CBRS) Stock Is Breaking Records. What’s Driving the Rally?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-breaking-021815639.html?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Wall Street Loses an Investing Legend: Berkshire Hathaway's Warren Buffett Dies at 96",
+      "link": "https://www.fool.com/investing/2026/12/01/wall-street-loses-an-investing-legend-berkshire-hathaway-warren-buffett-dies-at-96/?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "The 1 Simple Reason to Buy IREN Stock",
+      "link": "https://www.fool.com/investing/2026/12/01/the-1-simple-reason-to-buy-iren-stock/?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Is OpenAI Accidentally Making the Case for Anthropic?",
+      "link": "https://www.fool.com/investing/2026/12/01/is-openai-accidentally-making-the-case-for-anthropic/?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+      "link": "https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/?.tsrc=rss",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     }
-  },
-  "garmin_updated": "2026-12-02"
+  ]
 }
