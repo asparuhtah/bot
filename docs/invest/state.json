@@ -1,11 +1,11 @@
 {
   "last_prices": {
     "BTC": {
-      "price": 59542.0,
+      "price": 52133.0,
       "ccy": "USD",
-      "price_eur": 54843.0,
+      "price_eur": 48150.0,
       "src": "coingecko",
-      "at": "2026-12-02T12:58+02:00"
+      "at": "2026-12-03T15:14+02:00"
     },
     "ETC": {
       "price": 5.96,
@@ -22,64 +22,64 @@
       "at": "2026-11-26T06:29+02:00"
     },
     "EXI2": {
-      "price": 112.940002,
+      "price": 112.0,
       "ccy": "EUR",
-      "price_eur": 112.940002,
+      "price_eur": 112.0,
       "src": "yfinance",
-      "at": "2026-12-02T12:58+02:00"
+      "at": "2026-12-03T15:14+02:00"
     },
     "MRVL": {
-      "price": 153.669998,
+      "price": 153.919998,
       "ccy": "USD",
-      "price_eur": 141.59088,
+      "price_eur": 142.252452,
       "src": "yfinance",
-      "at": "2026-12-02T12:58+02:00"
+      "at": "2026-12-03T15:14+02:00"
     },
     "DFEN": {
-      "price": 51.52,
+      "price": 53.470001,
       "ccy": "EUR",
-      "price_eur": 51.52,
+      "price_eur": 53.470001,
       "src": "yfinance",
-      "at": "2026-12-02T12:58+02:00"
+      "at": "2026-12-03T15:14+02:00"
     },
     "NVDA": {
-      "price": 156.669998,
+      "price": 151.720001,
       "ccy": "USD",
-      "price_eur": 144.355067,
+      "price_eur": 140.219221,
       "src": "yfinance",
-      "at": "2026-12-02T12:58+02:00"
+      "at": "2026-12-03T15:14+02:00"
     },
     "ROBO": {
       "price": 38.92,
       "ccy": "EUR",
       "price_eur": 38.92,
       "src": "manual",
-      "at": "2026-12-02T12:58+02:00"
+      "at": "2026-12-03T15:14+02:00"
     },
     "PERSONAL": {
       "price": 327.83,
       "ccy": "EUR",
       "price_eur": 327.83,
       "src": "manual",
-      "at": "2026-12-02T12:58+02:00"
+      "at": "2026-12-03T15:14+02:00"
     },
     "CASH": {
       "price": 9.33,
       "ccy": "EUR",
       "price_eur": 9.33,
       "src": "manual",
-      "at": "2026-12-02T12:58+02:00"
+      "at": "2026-12-03T15:14+02:00"
     },
     "VWCE": {
-      "price": 169.279999,
+      "price": 168.979996,
       "ccy": "EUR",
-      "price_eur": 169.279999,
+      "price_eur": 168.979996,
       "src": "yfinance",
-      "at": "2026-12-02T12:58+02:00"
+      "at": "2026-12-03T15:14+02:00"
     }
   },
-  "last_eurusd": 1.08531,
-  "last_hour_logged": "2026-12-02 12",
+  "last_eurusd": 1.08202,
+  "last_hour_logged": "2026-12-03 15",
   "alert_state": {
     "ETC": "buy",
     "NVDA": "buy",
@@ -90,7 +90,7 @@
     "ETC:down": "2026-11-20",
     "FLR:up": "2026-09-30",
     "NVDA:down": "2026-11-19",
-    "BTC:down": "2026-11-20",
+    "BTC:down": "2026-12-03",
     "FLR:down": "2026-11-20",
     "ETC:up": "2026-11-26",
     "EXI2:down": "2026-11-26",
@@ -110,7 +110,7 @@
     "flags": {
       "dev_safe": "high",
       "dev_core": "low",
-      "dev_risky": "high"
+      "dev_risky": "ok"
     },
     "dip_peak": 169.279999,
     "dip_level": 0,
@@ -129,7 +129,7 @@
       "safe": 0.0,
       "inv_safe": 0,
       "inv_rest": 494.17,
-      "day": "2026-12-02",
+      "day": "2026-12-03",
       "port_start_value": 464.55,
       "start_invested": 494.17
     }
