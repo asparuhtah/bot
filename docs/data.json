@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-03T08:34:25.134216+00:00",
-  "eurUsd": 1.0813,
+  "lastUpdated": "2026-12-04T15:35:36.261562+00:00",
+  "eurUsd": 1.0823,
   "prices": {
-    "BTC-USD": 51718.0,
-    "ETC-USD": 4.96,
-    "FLR-USD": 0.004189,
+    "BTC-USD": 46867.0,
+    "ETC-USD": 4.66,
+    "FLR-USD": 0.00407,
     "EXI2.DE": 109.52,
-    "MRVL": 174.493665,
+    "MRVL": 174.33244,
     "DFEN.DE": 55.03,
-    "NVDA": 188.486082,
+    "NVDA": 188.311928,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 352.39,
-    "pnl": -46.28,
-    "pnlPct": -11.61
+    "totalCurrent": 342.41,
+    "pnl": -56.26,
+    "pnlPct": -14.11
   },
   "history": [
-    {
-      "date": "2026-11-03",
-      "total": 385.72,
-      "pnl": -12.95,
-      "pct": -3.25
-    },
     {
       "date": "2026-11-04",
       "total": 388.13,
@@ -197,301 +191,154 @@
       "total": 352.39,
       "pnl": -46.28,
       "pct": -11.61
+    },
+    {
+      "date": "2026-12-04",
+      "total": 342.41,
+      "pnl": -56.26,
+      "pct": -14.11
     }
   ],
   "news": [
     {
-      "title": "Top Nvidia lawyer ‘absolutely contradicted’ Huang on China claims",
-      "link": "https://uk.finance.yahoo.com/news/top-nvidia-lawyer-absolutely-contradicted-083008917.html?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
-      "link": "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Jensen Huang, Nvidia General Counsel Testimonies Show ‘Alarming Cluelessness’ Over China Threats’; Cathie Wood Trims NVDA Stake",
-      "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-nvidia-general-counsel-testimonies-show-alarming-cluelessness-over-china-threats-cathie-wood-trims-nvda-stake/cN55K4fR9qZ?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Iran Could Be ‘Emboldened and Enabled’ By Chips Sent to China, Says Richard Blumenthal Amid Nvidia Probe: ‘May Put At Risk Our Own Troops’",
-      "link": "https://finance.yahoo.com/technology/ai/articles/iran-could-emboldened-enabled-chips-053513641.html?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-inquiry-052536701.html?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
-      "link": "https://finance.yahoo.com/technology/ai/articles/dayone-data-centers-moves-cut-051621038.html?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
-      "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
-      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-flags-a-very-tough-call-for-nvidia-stock-investors?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "AP Top Extended Financial Headlines at 3:20 a.m. EST",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ap-top-extended-financial-headlines-050000967.html?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "AP Top Financial News at 3:20 a.m. EST",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ap-top-financial-news-12-050000520.html?.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math",
-      "link": "https://www.tikr.com/blog/marvell-erases-a-6-premarket-drop-as-its-record-quarter-outweighs-doubts-about-the-lumentum-deals-math?ref=yahoofinance&tlnk=yf-261202-2mr42rx4&.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Lumentum Ends Higher With Marvell After a Premarket Slide. Marvell’s CEO Is “Increasingly Optimistic” the Deal Closes by 2027",
-      "link": "https://www.tikr.com/blog/lumentum-ends-higher-with-marvell-after-a-premarket-slide-marvells-ceo-is-increasingly-optimistic-the-deal-closes-by-2027?ref=yahoofinance&tlnk=yf-261202-r29vx22p&.tsrc=rss",
-      "date": "2026-12-03",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-04": {
+      "title": "Friday rundown: Weak jobs report and tech sector getting hit",
+      "link": "https://finance.yahoo.com/video/friday-rundown-weak-jobs-report-and-tech-sector-getting-hit-152252543.html?.tsrc=rss",
       "date": "2026-12-04",
-      "steps": 1367,
-      "resting_hr": 59,
-      "body_battery": 7,
-      "avg_stress": 53,
-      "sleep": {
-        "total_min": 0,
-        "deep_min": 0,
-        "light_min": 0,
-        "rem_min": 0,
-        "awake_min": 0,
-        "score": null,
-        "start": null,
-        "end": null
-      },
-      "activities": []
-    },
-    "2026-12-03": {
-      "date": "2026-12-03",
-      "steps": 11565,
-      "resting_hr": 53,
-      "body_battery": 42,
-      "avg_stress": 46,
-      "sleep": {
-        "total_min": 289,
-        "deep_min": 51,
-        "light_min": 219,
-        "rem_min": 19,
-        "awake_min": 39,
-        "score": 54,
-        "start": 1796264280000,
-        "end": 1796283960000
-      },
-      "activities": []
-    },
-    "2026-12-02": {
-      "date": "2026-12-02",
-      "steps": 20360,
-      "resting_hr": 58,
-      "body_battery": 32,
-      "avg_stress": 45,
-      "sleep": {
-        "total_min": 429,
-        "deep_min": 89,
-        "light_min": 324,
-        "rem_min": 16,
-        "awake_min": 73,
-        "score": 39,
-        "start": 1796164740000,
-        "end": 1796194860000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-02 17:20:47",
-          "duration_s": 4163,
-          "distance_m": 0.0,
-          "calories": 515,
-          "avg_hr": 126,
-          "max_hr": 169,
-          "avg_speed": 0.0
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-01": {
-      "date": "2026-12-01",
-      "steps": 11885,
-      "resting_hr": 56,
-      "body_battery": 48,
-      "avg_stress": 43,
-      "sleep": {
-        "total_min": 417,
-        "deep_min": 117,
-        "light_min": 245,
-        "rem_min": 55,
-        "awake_min": 55,
-        "score": 66,
-        "start": 1796078280000,
-        "end": 1796106600000
-      },
-      "activities": []
-    },
-    "2026-11-30": {
-      "date": "2026-11-30",
-      "steps": 12033,
-      "resting_hr": 57,
-      "body_battery": 22,
-      "avg_stress": 48,
-      "sleep": {
-        "total_min": 339,
-        "deep_min": 120,
-        "light_min": 212,
-        "rem_min": 7,
-        "awake_min": 58,
-        "score": 41,
-        "start": 1796010900000,
-        "end": 1796034720000
-      },
-      "activities": []
-    },
-    "2026-11-29": {
-      "date": "2026-11-29",
-      "steps": 7605,
-      "resting_hr": 51,
-      "body_battery": 52,
-      "avg_stress": 46,
-      "sleep": {
-        "total_min": 360,
-        "deep_min": 160,
-        "light_min": 191,
-        "rem_min": 9,
-        "awake_min": 60,
-        "score": 54,
-        "start": 1795915860000,
-        "end": 1795941060000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-11-29 11:47:00",
-          "duration_s": 2764,
-          "distance_m": 0.0,
-          "calories": 320,
-          "avg_hr": 121,
-          "max_hr": 173,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "What Huang's testimony revealed about Nvidia's succession planning",
+      "link": "https://finance.yahoo.com/video/what-huangs-testimony-revealed-about-nvidias-succession-planning-150441149.html?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-11-28": {
-      "date": "2026-11-28",
-      "steps": 3259,
-      "resting_hr": 57,
-      "body_battery": 5,
-      "avg_stress": 58,
-      "sleep": {
-        "total_min": 221,
-        "deep_min": 57,
-        "light_min": 164,
-        "rem_min": 0,
-        "awake_min": 37,
-        "score": 28,
-        "start": 1795840680000,
-        "end": 1795856160000
-      },
-      "activities": []
+    {
+      "title": "Nvidia stock drops amid renewed AI trade jitters",
+      "link": "https://finance.yahoo.com/technology/article/nvidia-stock-drops-amid-renewed-ai-trade-jitters-145428155.html?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Jensen Huang's Credibility Problem Could Weigh on Nvidia Stock.",
+      "link": "https://www.fool.com/investing/2026/12/04/jensen-huang-credibility-problem-could-weigh-on-nvidia-stock/?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "1 Reliable Vanguard ETF I'd Recommend to Anyone Starting Their Investing Journey Today",
+      "link": "https://www.fool.com/investing/2026/12/04/1-reliable-vanguard-etf-id-recommend-to-anyone-starting-their-investing-journey-today/?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Trump Sees ‘Nothing Criminal’ In Jensen Huang’s Testimony, Wants Nvidia Hearings To End",
+      "link": "https://stocktwits.com/news-articles/markets/equity/trump-sees-nothing-criminal-in-jensen-huang-testimony-wants-nvidia-hearings-to-end/cN5IGdtR9s4?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Marvell Sinks 7% as OpenAI Revenue Shortfall Report Hits AI Chip Stocks",
+      "link": "https://www.tikr.com/blog/marvell-sinks-7-as-openai-revenue-shortfall-report-hits-ai-chip-stocks?ref=yahoofinance&tlnk=yf-261204-cp4pc3mr&.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Factories Fell To 8% Of US Jobs. Offices Next?",
+      "link": "https://www.trefis.com/stock/spy/articles/631218/factories-fell-to-8-of-us-jobs-offices-next/2026-12-04?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Tech Stocks Slide After OpenAI Slowdown",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+      "link": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "This AI Chip Company Could Be the Next Big Winner Nobody Is Paying Attention To",
+      "link": "https://247wallst.com/investing/2026/12/04/this-ai-chip-company-could-be-the-next-big-winner-nobody-is-paying-attention-to/?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "‘Could Be the WorldCom of This Cycle,’ Says Michael Burry. Oracle Just Dropped 7%. Here’s What It Means for a 64-Year-Old With $100,000 in Oracle",
+      "link": "https://247wallst.com/investing/2026/12/04/could-be-the-worldcom-of-this-cycle-says-michael-burry-oracle-just-dropped-7-heres-what-it-means-for-a-64-year-old-with-100000-in-oracle/?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why Did Micron Stock Jump On Thursday?",
+      "link": "https://www.trefis.com/stock/mu/articles/631468/why-did-micron-stock-jump-on-thursday/2026-12-04?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Elon Musk Says Optimus Could Be 80% of Tesla’s Revenue. The Stock Is Up 11% Over the Past Week. Can It Hit Morgan Stanley’s $440 Target?",
+      "link": "https://247wallst.com/investing/2026/12/04/elon-musk-says-optimus-could-be-80-of-teslas-revenue-the-stock-is-up-11-over-the-past-week-can-it-hit-morgan-stanleys-440-target/?.tsrc=rss",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     }
-  },
-  "garmin_updated": "2026-12-04"
+  ]
 }
