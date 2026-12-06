@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-05T16:01:35.407414+00:00",
-  "eurUsd": 1.0785,
+  "lastUpdated": "2026-12-06T16:04:36.823379+00:00",
+  "eurUsd": 1.0783,
   "prices": {
-    "BTC-USD": 38990.0,
-    "ETC-USD": 3.78,
-    "FLR-USD": 0.003316,
+    "BTC-USD": 42879.0,
+    "ETC-USD": 4.26,
+    "FLR-USD": 0.003676,
     "EXI2.DE": 109.52,
-    "MRVL": 174.946685,
+    "MRVL": 174.979134,
     "DFEN.DE": 55.03,
-    "NVDA": 188.975429,
+    "NVDA": 189.010479,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 324.1,
-    "pnl": -74.57,
-    "pnlPct": -18.7
+    "totalCurrent": 333.66,
+    "pnl": -65.01,
+    "pnlPct": -16.31
   },
   "history": [
-    {
-      "date": "2026-11-05",
-      "total": 386.63,
-      "pnl": -12.04,
-      "pct": -3.02
-    },
     {
       "date": "2026-11-06",
       "total": 385.16,
@@ -197,301 +191,154 @@
       "total": 324.1,
       "pnl": -74.57,
       "pct": -18.7
+    },
+    {
+      "date": "2026-12-06",
+      "total": 333.66,
+      "pnl": -65.01,
+      "pct": -16.31
     }
   ],
   "news": [
     {
-      "title": "Meet the 1 Dividend King I'd Buy With $2,500, Even If the Nasdaq Correction Gets Worse",
-      "link": "https://www.fool.com/investing/2026/12/05/meet-the-1-dividend-king-id-buy-with-2500-even-if-the-nasdaq-correction-gets-worse/?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "“It’s Hard to Be Nvidia Shareholders”: Jim Cramer’s Club May Trim Nvidia Stock",
-      "link": "https://247wallst.com/investing/2026/12/05/its-hard-to-be-nvidia-shareholders-jim-cramers-club-may-trim-nvidia-stock/?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Stock Market Week Ahead: Two Key Challenges For Early December",
-      "link": "https://finance.yahoo.com/m/ee798a38-61bd-349c-ba0e-f8b7b89de68c/stock-market-week-ahead%3A-two.html?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Marvell Stock Has Shed More Than $140 Billion Since June. What Went Wrong?",
-      "link": "https://www.fool.com/investing/2026/12/05/marvell-stock-has-shed-more-than-usd140-billion-since-june-what-went-wrong/?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "SpaceX Is Building 3GW on “If You Build It, They Will Come.” GPU Rents Just Eased 10%, per SemiAnalysis",
-      "link": "https://www.tikr.com/blog/spacex-is-building-3gw-on-if-you-build-it-they-will-come-gpu-rents-just-eased-10-per-semianalysis?ref=yahoofinance&tlnk=yf-261205-9gw48pjq&.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-      "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI’s Revenue Stall",
-      "link": "https://www.tikr.com/blog/forget-nvidia-cerebras-has-more-to-lose-from-openais-revenue-stall?ref=yahoofinance&tlnk=yf-261205-884m96v7&.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "The Nvidia Bump Is Mostly Gone for Cerebras Stock",
-      "link": "https://247wallst.com/investing/2026/12/05/the-nvidia-bump-is-mostly-gone-for-cerebras-stock/?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "How to Know If You Have Enough to Retire in 2028 — A Simple Framework",
-      "link": "https://www.fool.com/retirement/2026/12/05/how-to-know-if-you-have-enough-to-retire-in-2028-a-simple-framework/?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Rivian Set a Delivery Record, and It’s Only Going to Get Better",
-      "link": "https://www.fool.com/investing/2026/12/05/rivian-set-a-delivery-record-and-it-s-only-going-to-get-better/?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "If Quantum Computers Break Encryption, What Happens to Bitcoin?",
-      "link": "https://www.fool.com/investing/2026/12/05/if-quantum-computers-break-encryption-what-happens-to-bitcoin/?.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
-      "link": "https://www.tikr.com/blog/tsmc-is-down-26-from-its-october-high-but-c-c-wei-doesnt-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-hqfg3gwh&.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Applied Optoelectronics Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
-      "link": "https://www.tikr.com/blog/applied-optoelectronics-just-dropped-34-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-p625ffj8&.tsrc=rss",
-      "date": "2026-12-05",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-06": {
+      "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
+      "link": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html?.tsrc=rss",
       "date": "2026-12-06",
-      "steps": 2814,
-      "resting_hr": 53,
-      "body_battery": 65,
-      "avg_stress": 27,
-      "sleep": {
-        "total_min": 414,
-        "deep_min": 64,
-        "light_min": 310,
-        "rem_min": 40,
-        "awake_min": 10,
-        "score": 75,
-        "start": 1796515260000,
-        "end": 1796540700000
-      },
-      "activities": []
-    },
-    "2026-12-05": {
-      "date": "2026-12-05",
-      "steps": 13016,
-      "resting_hr": 58,
-      "body_battery": 28,
-      "avg_stress": 44,
-      "sleep": {
-        "total_min": 349,
-        "deep_min": 83,
-        "light_min": 266,
-        "rem_min": 0,
-        "awake_min": 10,
-        "score": 40,
-        "start": 1796433780000,
-        "end": 1796455320000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-05 10:37:52",
-          "duration_s": 2712,
-          "distance_m": 0.0,
-          "calories": 318,
-          "avg_hr": 122,
-          "max_hr": 159,
-          "avg_speed": 0.0
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-04": {
-      "date": "2026-12-04",
-      "steps": 18163,
-      "resting_hr": 53,
-      "body_battery": 10,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 252,
-        "deep_min": 94,
-        "light_min": 158,
-        "rem_min": 0,
-        "awake_min": 13,
-        "score": 33,
-        "start": 1796351640000,
-        "end": 1796367540000
-      },
-      "activities": []
-    },
-    "2026-12-03": {
-      "date": "2026-12-03",
-      "steps": 11565,
-      "resting_hr": 53,
-      "body_battery": 42,
-      "avg_stress": 46,
-      "sleep": {
-        "total_min": 289,
-        "deep_min": 51,
-        "light_min": 219,
-        "rem_min": 19,
-        "awake_min": 39,
-        "score": 54,
-        "start": 1796264280000,
-        "end": 1796283960000
-      },
-      "activities": []
-    },
-    "2026-12-02": {
-      "date": "2026-12-02",
-      "steps": 20360,
-      "resting_hr": 58,
-      "body_battery": 32,
-      "avg_stress": 45,
-      "sleep": {
-        "total_min": 429,
-        "deep_min": 89,
-        "light_min": 324,
-        "rem_min": 16,
-        "awake_min": 73,
-        "score": 39,
-        "start": 1796164740000,
-        "end": 1796194860000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-02 17:20:47",
-          "duration_s": 4163,
-          "distance_m": 0.0,
-          "calories": 515,
-          "avg_hr": 126,
-          "max_hr": 169,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-record-revenue-leadership-155149758.html?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-01": {
-      "date": "2026-12-01",
-      "steps": 11885,
-      "resting_hr": 56,
-      "body_battery": 48,
-      "avg_stress": 43,
-      "sleep": {
-        "total_min": 417,
-        "deep_min": 117,
-        "light_min": 245,
-        "rem_min": 55,
-        "awake_min": 55,
-        "score": 66,
-        "start": 1796078280000,
-        "end": 1796106600000
-      },
-      "activities": []
+    {
+      "title": "Goldman Sachs sends a strong signal to Nvidia stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/goldman-sachs-sends-a-strong-signal-to-nvidia-stock-investors?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-11-30": {
-      "date": "2026-11-30",
-      "steps": 12033,
-      "resting_hr": 57,
-      "body_battery": 22,
-      "avg_stress": 48,
-      "sleep": {
-        "total_min": 339,
-        "deep_min": 120,
-        "light_min": 212,
-        "rem_min": 7,
-        "awake_min": 58,
-        "score": 41,
-        "start": 1796010900000,
-        "end": 1796034720000
-      },
-      "activities": []
+    {
+      "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know.",
+      "link": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "3 Popular AI Stocks to Sell Before They Fall Up to 94% in 2027, According to Wall Street",
+      "link": "https://www.fool.com/investing/2026/12/06/3-popular-ai-stocks-to-sell-before-they-fall-up-to-94-in-2027-according-to-wall-street/?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Prediction: This Will Be Marvell's Stock Price by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/06/prediction-this-will-be-marvells-stock-price-by-the-end-of-2027/?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Trump’s Commerce Chief Lutnick Says “I Have Nothing to Hide.” His December 17 Hearing Puts Nvidia’s Asia Sales on Trial",
+      "link": "https://www.tikr.com/blog/trumps-commerce-chief-lutnick-says-i-have-nothing-to-hide-his-december-17-hearing-puts-nvidias-asia-sales-on-trial?ref=yahoofinance&tlnk=yf-261206-r6jgmr7r&.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+      "link": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy’",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-nvidia-scrutiny-dark-day-jensen-huang-aapl-stock-single-best-buy/cN5fO7BR9td?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks",
+      "link": "https://www.fool.com/investing/2026/12/06/follow-the-smart-money-billionaire-investor-george-soros-was-recently-buying-these-4-ai-stocks/?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "I’m 45 and tired of the volatility of the stock market. Can’t I just park my cash in high-yield savings until I retire?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/m-45-tired-volatility-stock-120000495.html?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing.",
+      "link": "https://www.fool.com/investing/2026/12/06/should-you-buy-anthropic-stock-before-2027-here-s-what-i-m-doing/?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Don’t Ignore These 2 Numbers if You Own CrowdStrike Stock",
+      "link": "https://www.fool.com/investing/2026/12/06/don-t-ignore-these-2-numbers-if-you-own-crowdstrike-stock/?.tsrc=rss",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     }
-  },
-  "garmin_updated": "2026-12-06"
+  ]
 }
