@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-08T19:14:36.524835+00:00",
-  "eurUsd": 1.0858,
+  "lastUpdated": "2026-12-09T21:56:34.958459+00:00",
+  "eurUsd": 1.0886,
   "prices": {
-    "BTC-USD": 43778.0,
-    "ETC-USD": 4.34,
-    "FLR-USD": 0.003714,
+    "BTC-USD": 45847.0,
+    "ETC-USD": 4.31,
+    "FLR-USD": 0.003733,
     "EXI2.DE": 109.52,
-    "MRVL": 173.770492,
+    "MRVL": 173.323535,
     "DFEN.DE": 55.03,
-    "NVDA": 187.704918,
+    "NVDA": 187.22212,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 334.88,
-    "pnl": -63.79,
-    "pnlPct": -16.0
+    "totalCurrent": 337.75,
+    "pnl": -60.92,
+    "pnlPct": -15.28
   },
   "history": [
-    {
-      "date": "2026-11-08",
-      "total": 383.39,
-      "pnl": -15.28,
-      "pct": -3.83
-    },
     {
       "date": "2026-11-09",
       "total": 381.24,
@@ -197,301 +191,154 @@
       "total": 334.88,
       "pnl": -63.79,
       "pct": -16.0
+    },
+    {
+      "date": "2026-12-09",
+      "total": 337.75,
+      "pnl": -60.92,
+      "pct": -15.28
     }
   ],
   "news": [
     {
-      "title": "Does Jensen Huang face a higher standard?",
-      "link": "https://finance.yahoo.com/video/does-jensen-huang-face-a-higher-standard-184505917.html?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Update: Three Defendants Charged by DOJ With Conspiring to Divert Nvidia Technology to China in Superseding Indictment",
-      "link": "https://finance.yahoo.com/technology/articles/three-defendants-charged-doj-conspiring-190902330.html?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD",
-      "link": "https://247wallst.com/investing/2026/12/08/it-is-such-a-buy-here-says-jim-cramer-of-amd-as-he-tells-investors-to-sell-nvidia-heres-what-it-means-for-a-65-year-old-with-100000-in-amd/?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Trump’s NVIDIA-Linked Holdings Reportedly Lost Up to $104 Million Before Jensen Huang’s Return. Here’s What It Means for a 65-Year-Old With $100,000 in NVIDIA",
-      "link": "https://247wallst.com/investing/2026/12/08/trumps-nvidia-linked-holdings-reportedly-lost-up-to-104-million-before-jensen-huangs-return-heres-what-it-means-for-a-65-year-old-with-100000-in-nvidia/?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Is Nvidia a Buy Before 2026 Ends? 2 Things to Watch in December.",
-      "link": "https://www.fool.com/investing/2026/12/08/is-nvidia-a-buy-before-2026-ends-2-things-to-watch-in-december/?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-91-184553424.html?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Hop-on's Digitalage Debuts NVIDIA Explainer, Advances iOS Testing With Voice-Following Teleprompter",
-      "link": "https://finance.yahoo.com/media-advertising/articles/hop-ons-digitalage-debuts-nvidia-184500739.html?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia's Huang still 'indispensable' despite controversy, experts say",
-      "link": "https://www.usatoday.com/story/money/2026/12/08/jensen-huang-nvidia-ai-chips-indispensable/93129127007/?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade",
-      "link": "https://www.fool.com/investing/2026/12/08/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-semiconductor-stock-id-buy-and-hold-for-a-decade/?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Sector Update: Tech Stocks Mixed Tuesday Afternoon",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-tuesday-182725780.html?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Stock Market Today: Dow Gains Momentum, Anthropic Cuts Its Losses, But JPMorgan Slumps (Live Coverage)",
-      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-gains.html?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "AMD Stocks Fall 4.98% as OpenAI Revenue Doubts Hit Its 6-Gigawatt Order Book",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-fall-4-98-184502508.html?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Why Fortinet Stock Rallied on Tuesday",
-      "link": "https://www.fool.com/investing/2026/12/08/why-fortinet-stock-rallied-on-tuesday/?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Vertiv Stocks Drop 8.76% as JPMorgan Trims Target to $233 on AI Capex Doubts",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-drop-8-76-182751772.html?.tsrc=rss",
-      "date": "2026-12-08",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-09": {
+      "title": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
+      "link": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss",
       "date": "2026-12-09",
-      "steps": 3646,
-      "resting_hr": 56,
-      "body_battery": 30,
-      "avg_stress": 42,
-      "sleep": {
-        "total_min": 414,
-        "deep_min": 55,
-        "light_min": 325,
-        "rem_min": 34,
-        "awake_min": 46,
-        "score": 60,
-        "start": 1796768520000,
-        "end": 1796796120000
-      },
-      "activities": []
-    },
-    "2026-12-08": {
-      "date": "2026-12-08",
-      "steps": 12976,
-      "resting_hr": 50,
-      "body_battery": 70,
-      "avg_stress": 35,
-      "sleep": {
-        "total_min": 452,
-        "deep_min": 98,
-        "light_min": 295,
-        "rem_min": 59,
-        "awake_min": 27,
-        "score": 81,
-        "start": 1796682720000,
-        "end": 1796711460000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-08 11:59:44",
-          "duration_s": 3951,
-          "distance_m": 0.0,
-          "calories": 573,
-          "avg_hr": 139,
-          "max_hr": 188,
-          "avg_speed": 0.0
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-07": {
-      "date": "2026-12-07",
-      "steps": 13780,
-      "resting_hr": 55,
-      "body_battery": 46,
-      "avg_stress": 40,
-      "sleep": {
-        "total_min": 391,
-        "deep_min": 71,
-        "light_min": 305,
-        "rem_min": 15,
-        "awake_min": 20,
-        "score": 43,
-        "start": 1796601120000,
-        "end": 1796625780000
-      },
-      "activities": []
-    },
-    "2026-12-06": {
-      "date": "2026-12-06",
-      "steps": 4523,
-      "resting_hr": 49,
-      "body_battery": 75,
-      "avg_stress": 30,
-      "sleep": {
-        "total_min": 414,
-        "deep_min": 64,
-        "light_min": 310,
-        "rem_min": 40,
-        "awake_min": 10,
-        "score": 75,
-        "start": 1796515260000,
-        "end": 1796540700000
-      },
-      "activities": []
-    },
-    "2026-12-05": {
-      "date": "2026-12-05",
-      "steps": 13016,
-      "resting_hr": 58,
-      "body_battery": 28,
-      "avg_stress": 44,
-      "sleep": {
-        "total_min": 349,
-        "deep_min": 83,
-        "light_min": 266,
-        "rem_min": 0,
-        "awake_min": 10,
-        "score": 40,
-        "start": 1796433780000,
-        "end": 1796455320000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-05 10:37:52",
-          "duration_s": 2712,
-          "distance_m": 0.0,
-          "calories": 318,
-          "avg_hr": 122,
-          "max_hr": 159,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows",
+      "link": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-04": {
-      "date": "2026-12-04",
-      "steps": 18163,
-      "resting_hr": 53,
-      "body_battery": 10,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 252,
-        "deep_min": 94,
-        "light_min": 158,
-        "rem_min": 0,
-        "awake_min": 13,
-        "score": 33,
-        "start": 1796351640000,
-        "end": 1796367540000
-      },
-      "activities": []
+    {
+      "title": "Campbell Soup Company Q1 2027 Earnings Call Summary",
+      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-campbell-soup-company-q1-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-03": {
-      "date": "2026-12-03",
-      "steps": 11565,
-      "resting_hr": 53,
-      "body_battery": 42,
-      "avg_stress": 46,
-      "sleep": {
-        "total_min": 289,
-        "deep_min": 51,
-        "light_min": 219,
-        "rem_min": 19,
-        "awake_min": 39,
-        "score": 54,
-        "start": 1796264280000,
-        "end": 1796283960000
-      },
-      "activities": []
+    {
+      "title": "Update: US Equity Indexes Drop as Fed Guides to Policy Tightening Next Year, Investors Await Nvidia's Regulatory Filing",
+      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-drop-fed-205610573.html?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-nvidia-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Rubio Distances Himself From Nvidia Scandal",
+      "link": "https://finance.yahoo.com/video/rubio-distances-himself-nvidia-scandal-205000491.html?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Cathie Wood makes a surprising shift from Nvidia to AMD",
+      "link": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Lisa Su Makes Bold Move in AMD's Battle With Nvidia",
+      "link": "https://finance.yahoo.com/technology/articles/lisa-su-makes-bold-move-204221706.html?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-major-stock-market-204204028.html?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-bets-40-eps-204150853.html?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "What Is Marvell Technology (MRVL) Betting On With Its New AI Cable Line?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-betting-ai-201128690.html?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies",
+      "link": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Adobe stock sinks as 2027 revenue forecast disappoints",
+      "link": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html?.tsrc=rss",
+      "date": "2026-12-09",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     }
-  },
-  "garmin_updated": "2026-12-09"
+  ]
 }
