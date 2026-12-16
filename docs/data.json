@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-15T03:03:34.262817+00:00",
-  "eurUsd": 1.073,
+  "lastUpdated": "2026-12-16T02:44:46.040076+00:00",
+  "eurUsd": 1.0742,
   "prices": {
-    "BTC-USD": 42104.0,
-    "ETC-USD": 4.23,
-    "FLR-USD": 0.003731,
+    "BTC-USD": 41736.0,
+    "ETC-USD": 4.32,
+    "FLR-USD": 0.003741,
     "EXI2.DE": 109.52,
-    "MRVL": 175.84343,
+    "MRVL": 175.646993,
     "DFEN.DE": 55.03,
-    "NVDA": 189.944082,
+    "NVDA": 189.731894,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 332.75,
-    "pnl": -65.92,
-    "pnlPct": -16.53
+    "totalCurrent": 332.64,
+    "pnl": -66.03,
+    "pnlPct": -16.56
   },
   "history": [
-    {
-      "date": "2026-11-13",
-      "total": 373.98,
-      "pnl": -24.69,
-      "pct": -6.19
-    },
     {
       "date": "2026-11-14",
       "total": 369.66,
@@ -197,301 +191,154 @@
       "total": 332.75,
       "pnl": -65.92,
       "pct": -16.53
+    },
+    {
+      "date": "2026-12-16",
+      "total": 332.64,
+      "pnl": -66.03,
+      "pct": -16.56
     }
   ],
   "news": [
     {
-      "title": "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.",
-      "link": "https://www.fool.com/investing/2026/12/14/democrats-will-soon-reclaim-control-of-congress-while-president-donald-trump-holds-veto-power-history-says-this-is-how-the-s-and-p-500-will-perform-in-this-scenario/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-      "link": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
-      "link": "https://www.fool.com/investing/2026/12/14/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-usd128-or-a-value-trap/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "‘That Stock Could Go Down Considerably,’ Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock’s 7 Worst Days Since October",
-      "link": "https://247wallst.com/investing/2026/12/14/that-stock-could-go-down-considerably-suze-orman-just-warned-if-nvidia-breaks-this-price-an-sp-500-index-fund-has-fallen-on-every-one-of-the-stocks-7-worst-days-since-october/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
-      "link": "https://www.fool.com/investing/2026/12/14/amd-vs-broadcom-which-artificial-intelligence-ai-chip-stock-is-the-better-buy-for-2027/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
-      "link": "https://www.fool.com/investing/2026/12/14/nvidia-trades-at-just-12-times-its-run-rate-earnings-here-s-what-the-market-is-afraid-of/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
-      "link": "https://www.fool.com/investing/2026/12/14/got-usd1-000-3-magnificent-artificial-intelligence-ai-stocks-to-buy-and-hold-through-2030/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Oracle Wraps Abilene Data Center Ahead of Schedule, Earning Praise From OpenAI’s Greg Brockman: ‘Grateful for Our Partnership’",
-      "link": "https://finance.yahoo.com/technology/ai/articles/oracle-wraps-abilene-data-center-014632123.html?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond",
-      "link": "https://www.fool.com/investing/2026/12/14/anthropic-vs-spacex-which-ipo-is-the-one-to-own-in-2027-and-beyond/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Where Will XRP Be in 5 Years?",
-      "link": "https://www.fool.com/investing/2026/12/14/where-will-xrp-be-in-5-years/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "In August, Oracle Was the Smallest AI Spender. It Just Doubled the Spending Pace.",
-      "link": "https://www.fool.com/investing/2026/12/14/in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Wall Street makes bold call on Anthropic stock after 46% rally",
-      "link": "https://www.thestreet.com/investing/wall-street-bullish-on-anthropic-stock-after-46-percent-rally?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Review & Preview: Holiday Blues",
-      "link": "https://finance.yahoo.com/m/d5adf43f-778d-3244-9e94-c3a882f761d3/review-%26-preview%3A-holiday.html?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-      "link": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-16": {
+      "title": "Asian stocks extend selling as traders eye more rate hikes",
+      "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
       "date": "2026-12-16",
-      "steps": 30,
-      "resting_hr": 59,
-      "body_battery": 10,
-      "avg_stress": 34,
-      "sleep": {
-        "total_min": 0,
-        "deep_min": 0,
-        "light_min": 0,
-        "rem_min": 0,
-        "awake_min": 0,
-        "score": null,
-        "start": null,
-        "end": null
-      },
-      "activities": []
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-15": {
+    {
+      "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
+      "link": "https://www.fool.com/investing/2026/12/15/prediction-nvidia-stock-will-recover-its-october-record-high-by-june-2028/?.tsrc=rss",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-to-20-month-low-ceo-jensen-huang-reportedly-revealed-more-affairs-than-previously-disclosed/cN56tzyRaRP?.tsrc=rss",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?",
+      "link": "https://stocktwits.com/news-articles/markets/equity/why-did-nvda-stla-usar-stocks-plunge-to-52-week-lows-today/cN56txpRaR2?.tsrc=rss",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Market Chatter: US Exports of Computer Equipment to Malaysia Surge Amid AI Boom",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-us-exports-computer-005745599.html?.tsrc=rss",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+      "link": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+      "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html?.tsrc=rss",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
+      "link": "https://www.tikr.com/blog/51-upside-for-coherent-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-p97gvx26&.tsrc=rss",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+      "link": "https://finance.yahoo.com/economy/policy/articles/anthony-pompliano-says-government-free-003005119.html?.tsrc=rss",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-sweetens-payment-financing-terms-for-major-us-cloud-buyers-amid-chip-export-shifts/cN5ySalRab6?.tsrc=rss",
       "date": "2026-12-15",
-      "steps": 12498,
-      "resting_hr": 50,
-      "body_battery": 55,
-      "avg_stress": 40,
-      "sleep": {
-        "total_min": 408,
-        "deep_min": 91,
-        "light_min": 303,
-        "rem_min": 14,
-        "awake_min": 35,
-        "score": 56,
-        "start": 1797286860000,
-        "end": 1797313440000
-      },
-      "activities": []
-    },
-    "2026-12-14": {
-      "date": "2026-12-14",
-      "steps": 11814,
-      "resting_hr": 52,
-      "body_battery": 56,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 411,
-        "deep_min": 75,
-        "light_min": 278,
-        "rem_min": 58,
-        "awake_min": 53,
-        "score": 63,
-        "start": 1797204360000,
-        "end": 1797232200000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-14 12:00:00",
-          "duration_s": 4272,
-          "distance_m": 0.0,
-          "calories": 528,
-          "avg_hr": 128,
-          "max_hr": 180,
-          "avg_speed": 0.0
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-13": {
-      "date": "2026-12-13",
-      "steps": 10189,
-      "resting_hr": 49,
-      "body_battery": 83,
-      "avg_stress": 33,
-      "sleep": {
-        "total_min": 485,
-        "deep_min": 92,
-        "light_min": 315,
-        "rem_min": 78,
-        "awake_min": 37,
-        "score": 81,
-        "start": 1797117900000,
-        "end": 1797149220000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-13 17:45:50",
-          "duration_s": 4442,
-          "distance_m": 0.0,
-          "calories": 439,
-          "avg_hr": 117,
-          "max_hr": 170,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "Alice Huang and Megaspeed Were a Central Pipeline of Nvidia Chips for China Despite Denials: Report",
+      "link": "https://www.ibtimes.com/alice-huang-megaspeed-china-ai-chip-controls-3810911?.tsrc=rss",
+      "date": "2026-12-15",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-12": {
-      "date": "2026-12-12",
-      "steps": 6158,
-      "resting_hr": 55,
-      "body_battery": 32,
-      "avg_stress": 39,
-      "sleep": {
-        "total_min": 334,
-        "deep_min": 100,
-        "light_min": 234,
-        "rem_min": 0,
-        "awake_min": 4,
-        "score": 55,
-        "start": 1797036480000,
-        "end": 1797056760000
-      },
-      "activities": []
+    {
+      "title": "Nvidia investors may be mistaking a warning for an opportunity",
+      "link": "https://www.thestreet.com/investing/nvidia-record-low-valuation-trap?.tsrc=rss",
+      "date": "2026-12-15",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-11": {
-      "date": "2026-12-11",
-      "steps": 13044,
-      "resting_hr": 64,
-      "body_battery": 12,
-      "avg_stress": 54,
-      "sleep": {
-        "total_min": 289,
-        "deep_min": 66,
-        "light_min": 217,
-        "rem_min": 6,
-        "awake_min": 68,
-        "score": 33,
-        "start": 1796953560000,
-        "end": 1796974980000
-      },
-      "activities": []
-    },
-    "2026-12-10": {
-      "date": "2026-12-10",
-      "steps": 14836,
-      "resting_hr": 58,
-      "body_battery": 25,
-      "avg_stress": 48,
-      "sleep": {
-        "total_min": 357,
-        "deep_min": 80,
-        "light_min": 257,
-        "rem_min": 20,
-        "awake_min": 15,
-        "score": 43,
-        "start": 1796863980000,
-        "end": 1796886300000
-      },
-      "activities": []
+    {
+      "title": "Brazil, Canada and Mexico Are Starting Their Own Trade Club",
+      "link": "https://app.moby.co/home/news/news-2-brazil-canada-and-mexico-are-starting-their-own-trade-club?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "date": "2026-12-15",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     }
-  },
-  "garmin_updated": "2026-12-16"
+  ]
 }
