@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-16T17:43:53.791602+00:00",
-  "eurUsd": 1.0668,
+  "lastUpdated": "2026-12-17T13:55:40.418572+00:00",
+  "eurUsd": 1.0701,
   "prices": {
-    "BTC-USD": 40183.0,
-    "ETC-USD": 4.12,
-    "FLR-USD": 0.003636,
+    "BTC-USD": 42505.0,
+    "ETC-USD": 4.32,
+    "FLR-USD": 0.003741,
     "EXI2.DE": 109.52,
-    "MRVL": 176.865392,
+    "MRVL": 176.31997,
     "DFEN.DE": 55.03,
-    "NVDA": 191.047994,
+    "NVDA": 190.458836,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 329.55,
-    "pnl": -69.12,
-    "pnlPct": -17.34
+    "totalCurrent": 334.31,
+    "pnl": -64.36,
+    "pnlPct": -16.14
   },
   "history": [
-    {
-      "date": "2026-11-14",
-      "total": 369.66,
-      "pnl": -29.01,
-      "pct": -7.28
-    },
     {
       "date": "2026-11-15",
       "total": 366.02,
@@ -197,335 +191,154 @@
       "total": 329.55,
       "pnl": -69.12,
       "pct": -17.34
+    },
+    {
+      "date": "2026-12-17",
+      "total": 334.31,
+      "pnl": -64.36,
+      "pct": -16.14
     }
   ],
   "news": [
     {
-      "title": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
-      "link": "https://finance.yahoo.com/technology/article/half-of-all-ai-companies-could-fail-in-the-next-5-years-former-cisco-ceo-warns-174137394.html?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship",
-      "link": "https://finance.yahoo.com/technology/ai/article/new-york-attorney-general-investigating-nvidia-over-affairs-megaspeed-relationship-173849172.html?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
-      "link": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "TSMC plans $22.6B Texas chip plant, bringing more than 2,000 jobs",
-      "link": "https://www.usatoday.com/story/news/state/texas/2026/12/16/tsmc-plans-22-billion-us-expansion-in-texas-near-college-station/93259901007/?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Top Midday Stories: Nvidia CEO Huang Discloses Additional Affairs With Foreign Nationals in House Hearing; Stellantis Suppliers Facing Payment Delays",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-ceo-171750590.html?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "The New York attorney general is investigating Nvidia, a source tells AP",
-      "link": "https://finance.yahoo.com/technology/ai/articles/york-attorney-general-investigating-ai-171438867.html?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Stock Market Today: Dow Edges Up After Sell-Off; Nvidia Faces New Probe (Live Coverage)",
-      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-edges.html?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Elizabeth Warren Says Nvidia ‘Fuels’ US-China AI Race, Pushes Back On Superintelligence Ban Comparison",
-      "link": "https://stocktwits.com/news-articles/markets/equity/elizabeth-warren-says-nvidia-fuels-us-china-ai-race-pushes-back-on-superintelligence-ban-comparison/cNdGLAdRaT8?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Are Billionaire Investors Buying the Nvidia Dip? Here's What the Latest Filings Show",
-      "link": "https://www.fool.com/investing/2026/12/16/are-billionaire-investors-buying-the-nvidia-dip-heres-what-the-latest-filings-show/?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rise-1-68-170026685.html?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Piper Sandler Sees Google’s Hardware Business Growing “From $8 Billion” to $100 Billion-Plus. Watch Out, Nvidia",
-      "link": "https://www.tikr.com/blog/piper-sandler-sees-googles-hardware-business-growing-from-8-billion-to-100-billion-plus-watch-out-nvidia?ref=yahoofinance&tlnk=yf-261216-gh8h7758&.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Big Tobacco Is Making a Run at Imperial Brands",
-      "link": "https://app.moby.co/home/news/news-big-tobacco-is-making-a-run-at-imperial-brands?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors",
-      "link": "https://www.fool.com/investing/2026/12/16/president-trump-just-delivered-fantastic-news-for-nvidia-stock-investors/?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Michael Burry switches Nvidia bearish bets for calls as AI rebound hedge",
-      "link": "https://www.proactiveinvestors.com/companies/news/1103691/michael-burry-switches-nvidia-bearish-bets-for-calls-as-ai-rebound-hedge-1103691.html?.tsrc=rss",
-      "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-17": {
+      "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html?.tsrc=rss",
       "date": "2026-12-17",
-      "steps": 7449,
-      "resting_hr": 56,
-      "body_battery": 15,
-      "avg_stress": 44,
-      "sleep": {
-        "total_min": 300,
-        "deep_min": 67,
-        "light_min": 233,
-        "rem_min": 0,
-        "awake_min": 28,
-        "score": 37,
-        "start": 1797471060000,
-        "end": 1797490740000
-      },
-      "activities": []
-    },
-    "2026-12-16": {
-      "date": "2026-12-16",
-      "steps": 14839,
-      "resting_hr": 57,
-      "body_battery": 34,
-      "avg_stress": 53,
-      "sleep": {
-        "total_min": 205,
-        "deep_min": 68,
-        "light_min": 137,
-        "rem_min": 0,
-        "awake_min": 2,
-        "score": 39,
-        "start": 1797386220000,
-        "end": 1797398640000
-      },
-      "activities": [
-        {
-          "type": "hiit",
-          "name": "HIIT",
-          "start": "2026-12-16 15:02:45",
-          "duration_s": 1757,
-          "distance_m": 0.0,
-          "calories": 135,
-          "avg_hr": 99,
-          "max_hr": 145,
-          "avg_speed": 0.0
-        },
-        {
-          "type": "yoga",
-          "name": "Yoga",
-          "start": "2026-12-16 10:40:21",
-          "duration_s": 4221,
-          "distance_m": 0,
-          "calories": 341,
-          "avg_hr": 108,
-          "max_hr": 153,
-          "avg_speed": null
-        },
-        {
-          "type": "yoga",
-          "name": "Yoga",
-          "start": "2026-12-16 10:13:25",
-          "duration_s": 1560,
-          "distance_m": 0,
-          "calories": 122,
-          "avg_hr": 99,
-          "max_hr": 135,
-          "avg_speed": null
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-15": {
-      "date": "2026-12-15",
-      "steps": 12498,
-      "resting_hr": 50,
-      "body_battery": 55,
-      "avg_stress": 40,
-      "sleep": {
-        "total_min": 408,
-        "deep_min": 91,
-        "light_min": 303,
-        "rem_min": 14,
-        "awake_min": 35,
-        "score": 56,
-        "start": 1797286860000,
-        "end": 1797313440000
-      },
-      "activities": []
-    },
-    "2026-12-14": {
-      "date": "2026-12-14",
-      "steps": 11814,
-      "resting_hr": 52,
-      "body_battery": 56,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 411,
-        "deep_min": 75,
-        "light_min": 278,
-        "rem_min": 58,
-        "awake_min": 53,
-        "score": 63,
-        "start": 1797204360000,
-        "end": 1797232200000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-14 12:00:00",
-          "duration_s": 4272,
-          "distance_m": 0.0,
-          "calories": 528,
-          "avg_hr": 128,
-          "max_hr": 180,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "NVDA Rallies Ahead Of Lutnick Testimony — Yardeni Research Flags Unresolved Risks Around China, Chip Rentals",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-rallies-ahead-of-lutnick-testimony-yardeni-research-flags-unresolved-risks-around-china-chip-rentals/cNdcKf5Ra2h?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-13": {
-      "date": "2026-12-13",
-      "steps": 10189,
-      "resting_hr": 49,
-      "body_battery": 83,
-      "avg_stress": 33,
-      "sleep": {
-        "total_min": 485,
-        "deep_min": 92,
-        "light_min": 315,
-        "rem_min": 78,
-        "awake_min": 37,
-        "score": 81,
-        "start": 1797117900000,
-        "end": 1797149220000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-13 17:45:50",
-          "duration_s": 4442,
-          "distance_m": 0.0,
-          "calories": 439,
-          "avg_hr": 117,
-          "max_hr": 170,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "NVIDIA and Broadcom: two AI growth stocks compared",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-broadcom-two-ai-growth-132912051.html?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-12": {
-      "date": "2026-12-12",
-      "steps": 6158,
-      "resting_hr": 55,
-      "body_battery": 32,
-      "avg_stress": 39,
-      "sleep": {
-        "total_min": 334,
-        "deep_min": 100,
-        "light_min": 234,
-        "rem_min": 0,
-        "awake_min": 4,
-        "score": 55,
-        "start": 1797036480000,
-        "end": 1797056760000
-      },
-      "activities": []
+    {
+      "title": "What Just Happened To Marvell Stock?",
+      "link": "https://www.trefis.com/stock/mrvl/articles/635905/what-just-happened-to-marvell-stock-3/2026-12-17?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-11": {
-      "date": "2026-12-11",
-      "steps": 13044,
-      "resting_hr": 64,
-      "body_battery": 12,
-      "avg_stress": 54,
-      "sleep": {
-        "total_min": 289,
-        "deep_min": 66,
-        "light_min": 217,
-        "rem_min": 6,
-        "awake_min": 68,
-        "score": 33,
-        "start": 1796953560000,
-        "end": 1796974980000
-      },
-      "activities": []
+    {
+      "title": "Prediction: $10,000 in MercadoLibre Stock Will Be Worth This Much in 2031",
+      "link": "https://www.fool.com/investing/2026/12/17/prediction-usd10-000-in-mercadolibre-stock-will-be-worth-this-much-in-2031/?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Cerence AI Advances In-Vehicle Voice and Vision Experiences with an AI Box Built on NVIDIA",
+      "link": "https://finance.yahoo.com/technology/ai/articles/cerence-ai-advances-vehicle-voice-130000789.html?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "US Equity Futures Rise Pre-Bell as Tech Stocks Continue Rally",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-125937152.html?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Here's the Biggest Supply Shortage SpaceX Needs to Worry About in 2027 (Hint: It's Not Chips or Power)",
+      "link": "https://www.fool.com/investing/2026/12/17/biggest-supply-shortage-spacex-needs-worry-about-2027-hint-not-chips-power/?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
+      "link": "https://investorshub.advfn.com/market-news/article/42081/iren-deploys-first-managed-kubernetes-cluster-at-mackenzie-data-centre-in-canada?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/17/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "QTREX Among Eight Companies Forming Israel’s Cryogenics Consortium for Quantum Computing",
+      "link": "https://finance.yahoo.com/technology/ai/articles/qtrex-among-eight-companies-forming-130000414.html?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "This Utility Is Raising Its Dividend 7% in 2027, Nearly Double the Pace of Others. The Reason Is Oracle and Google.",
+      "link": "https://www.fool.com/investing/2026/12/17/this-utility-is-raising-its-dividend-7-in-2027-nearly-double-the-pace-of-others-the-reason-is-oracle-and-google/?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Premarket movers: CarMax jumps; Lennar, MillerKnoll fall",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-carmax-jumps-lennar-131311768.html?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     }
-  },
-  "garmin_updated": "2026-12-17"
+  ]
 }
