@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-18T13:32:56.415381+00:00",
-  "eurUsd": 1.0702,
+  "lastUpdated": "2026-12-19T12:53:54.152397+00:00",
+  "eurUsd": 1.0663,
   "prices": {
-    "BTC-USD": 41034.0,
-    "ETC-USD": 4.34,
-    "FLR-USD": 0.003697,
+    "BTC-USD": 44215.0,
+    "ETC-USD": 4.72,
+    "FLR-USD": 0.003929,
     "EXI2.DE": 109.52,
-    "MRVL": 176.303495,
+    "MRVL": 176.948326,
     "DFEN.DE": 55.03,
-    "NVDA": 190.441039,
+    "NVDA": 191.137579,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 332.05,
-    "pnl": -66.62,
-    "pnlPct": -16.71
+    "totalCurrent": 340.18,
+    "pnl": -58.49,
+    "pnlPct": -14.67
   },
   "history": [
-    {
-      "date": "2026-11-16",
-      "total": 364.25,
-      "pnl": -34.42,
-      "pct": -8.63
-    },
     {
       "date": "2026-11-17",
       "total": 362.83,
@@ -197,335 +191,154 @@
       "total": 332.05,
       "pnl": -66.62,
       "pct": -16.71
+    },
+    {
+      "date": "2026-12-19",
+      "total": 340.18,
+      "pnl": -58.49,
+      "pct": -14.67
     }
   ],
   "news": [
     {
-      "title": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
-      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "US Equity Futures Mostly Lower Pre-Bell as Tech Stock Rally Halts",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-125755097.html?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "How Much Nvidia Is Too Much On $3 Million?",
-      "link": "https://www.trefis.com/stock/nvda/articles/635508/how-much-nvidia-is-too-much-if-you-retire-with-3-million/2026-12-18?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
-      "link": "https://www.fool.com/investing/2026/12/18/spacex-is-buying-only-nvidia-chips-for-its-data-centers-here-s-what-that-means-for-nvidia-stock/?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
-      "link": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Micron's Record Quarter Wasn't Enough",
-      "link": "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.",
-      "link": "https://www.fool.com/investing/2026/12/18/prediction-broadcom-will-become-a-usd5-trillion-company-by-2029-here-s-the-math/?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy.",
-      "link": "https://www.fool.com/investing/2026/12/18/mercadolibre-is-down-more-than-35-from-its-high-history-says-this-is-when-to-buy/?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
-      "link": "https://investorshub.advfn.com/market-news/article/42171/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Breakfast News: Time to Freeze Satoshi’s Bitcoin?",
-      "link": "https://www.fool.com/investing/breakfast-news/2026/12/18/breakfast-news/?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "3 Simple Portfolio Moves All Investors Should Make Before 2027",
-      "link": "https://www.fool.com/investing/2026/12/18/3-simple-portfolio-moves-all-investors-should-make-before-2027/?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
-      "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "SPY Rose 3% Thursday. Most Second Rallies Have Failed",
-      "link": "https://www.trefis.com/stock/spy/articles/636170/stocks-jumped-3-thursday-after-one-failed-rally-the-next-failed-8-of-11-times/2026-12-18?.tsrc=rss",
-      "date": "2026-12-18",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-19": {
+      "title": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+      "link": "https://stocktwits.com/news-articles/markets/equity/howard-lutnick-grilled-over-nvidia-china-chip-sales-jassy-warns-of-nyc-exit-musk-maps-out-grok-s-next-models-mag-7-voices-this-week/cNdIMtaRad4?.tsrc=rss",
       "date": "2026-12-19",
-      "steps": 5367,
-      "resting_hr": 53,
-      "body_battery": 48,
-      "avg_stress": 25,
-      "sleep": {
-        "total_min": 274,
-        "deep_min": 71,
-        "light_min": 185,
-        "rem_min": 18,
-        "awake_min": 0,
-        "score": 56,
-        "start": 1797644940000,
-        "end": 1797661380000
-      },
-      "activities": []
-    },
-    "2026-12-18": {
-      "date": "2026-12-18",
-      "steps": 7258,
-      "resting_hr": 58,
-      "body_battery": 27,
-      "avg_stress": 42,
-      "sleep": {
-        "total_min": 385,
-        "deep_min": 97,
-        "light_min": 275,
-        "rem_min": 13,
-        "awake_min": 38,
-        "score": 58,
-        "start": 1797557220000,
-        "end": 1797582600000
-      },
-      "activities": []
-    },
-    "2026-12-17": {
-      "date": "2026-12-17",
-      "steps": 15733,
-      "resting_hr": 56,
-      "body_battery": 15,
-      "avg_stress": 54,
-      "sleep": {
-        "total_min": 300,
-        "deep_min": 67,
-        "light_min": 233,
-        "rem_min": 0,
-        "awake_min": 28,
-        "score": 37,
-        "start": 1797471060000,
-        "end": 1797490740000
-      },
-      "activities": []
-    },
-    "2026-12-16": {
-      "date": "2026-12-16",
-      "steps": 14839,
-      "resting_hr": 57,
-      "body_battery": 34,
-      "avg_stress": 53,
-      "sleep": {
-        "total_min": 205,
-        "deep_min": 68,
-        "light_min": 137,
-        "rem_min": 0,
-        "awake_min": 2,
-        "score": 39,
-        "start": 1797386220000,
-        "end": 1797398640000
-      },
-      "activities": [
-        {
-          "type": "hiit",
-          "name": "HIIT",
-          "start": "2026-12-16 15:02:45",
-          "duration_s": 1757,
-          "distance_m": 0.0,
-          "calories": 135,
-          "avg_hr": 99,
-          "max_hr": 145,
-          "avg_speed": 0.0
-        },
-        {
-          "type": "yoga",
-          "name": "Yoga",
-          "start": "2026-12-16 10:40:21",
-          "duration_s": 4221,
-          "distance_m": 0,
-          "calories": 341,
-          "avg_hr": 108,
-          "max_hr": 153,
-          "avg_speed": null
-        },
-        {
-          "type": "yoga",
-          "name": "Yoga",
-          "start": "2026-12-16 10:13:25",
-          "duration_s": 1560,
-          "distance_m": 0,
-          "calories": 122,
-          "avg_hr": 99,
-          "max_hr": 135,
-          "avg_speed": null
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-15": {
-      "date": "2026-12-15",
-      "steps": 12498,
-      "resting_hr": 50,
-      "body_battery": 55,
-      "avg_stress": 40,
-      "sleep": {
-        "total_min": 408,
-        "deep_min": 91,
-        "light_min": 303,
-        "rem_min": 14,
-        "awake_min": 35,
-        "score": 56,
-        "start": 1797286860000,
-        "end": 1797313440000
-      },
-      "activities": []
-    },
-    "2026-12-14": {
-      "date": "2026-12-14",
-      "steps": 11814,
-      "resting_hr": 52,
-      "body_battery": 56,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 411,
-        "deep_min": 75,
-        "light_min": 278,
-        "rem_min": 58,
-        "awake_min": 53,
-        "score": 63,
-        "start": 1797204360000,
-        "end": 1797232200000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-14 12:00:00",
-          "duration_s": 4272,
-          "distance_m": 0.0,
-          "calories": 528,
-          "avg_hr": 128,
-          "max_hr": 180,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "The Magnificent 7 Are Set to Trail the Other 493 Stocks for the First Time Since 2022",
+      "link": "https://247wallst.com/investing/2026/12/19/the-magnificent-7-are-set-to-trail-the-other-493-stocks-for-the-first-time-since-2022/?.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-13": {
-      "date": "2026-12-13",
-      "steps": 10189,
-      "resting_hr": 49,
-      "body_battery": 83,
-      "avg_stress": 33,
-      "sleep": {
-        "total_min": 485,
-        "deep_min": 92,
-        "light_min": 315,
-        "rem_min": 78,
-        "awake_min": 37,
-        "score": 81,
-        "start": 1797117900000,
-        "end": 1797149220000
-      },
-      "activities": [
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-13 17:45:50",
-          "duration_s": 4442,
-          "distance_m": 0.0,
-          "calories": 439,
-          "avg_hr": 117,
-          "max_hr": 170,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "Michael Burry Finds a 'Contrarian Value Play' in Cheap Nvidia Calls",
+      "link": "https://finance.yahoo.com/markets/options/articles/michael-burry-finds-contrarian-value-114504174.html?.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia’s Margin Beats Leaned on Provision Releases. In Three of Four Quarters It “Would Have Missed the Midpoint,” WSJ Says",
+      "link": "https://www.tikr.com/blog/nvidias-margin-beats-leaned-on-provision-releases-in-three-of-four-quarters-it-would-have-missed-the-midpoint-wsj-says?ref=yahoofinance&tlnk=yf-261219-m7v3j4hj&.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html?.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia Could Cover Up to 25% of Losses on Anthropic’s $17 Billion Chip Loan. Its Financing Role Isn’t Over",
+      "link": "https://www.tikr.com/blog/nvidia-could-cover-up-to-25-of-losses-on-anthropics-17-billion-chip-loan-its-financing-role-isnt-over?ref=yahoofinance&tlnk=yf-261219-5rxqwgvw&.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Jensen Huang Gets ‘Credible Framework to Defend’ from Howard Lutnick: Dan Ives on What Could Happen Next",
+      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-gets-credible-framework-104504062.html?.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street",
+      "link": "https://www.fool.com/investing/2026/12/19/nvidia-stock-worth-this-much-by-year-end-2027-wall-street/?.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "S&P 500 On Track For Grim Milestone Last Seen In 1941. 98 Years Of Market History Says Here’s What Happens Next",
+      "link": "https://247wallst.com/investing/2026/12/19/sp-500-on-track-for-grim-milestone-last-seen-in-1941-98-years-of-market-history-says-heres-what-happens-next/?.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "My 3 Favorite AI Semiconductor Stocks for 2027",
+      "link": "https://www.fool.com/investing/2026/12/19/my-3-favorite-ai-semiconductor-stocks-for-2027/?.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why This AI Cloud Stock Is at the Top of My Watchlist for 2027 After Its 57% Crash",
+      "link": "https://www.fool.com/investing/2026/12/19/why-ai-cloud-stock-top-my-watchlist-2027-after-its-57-crash/?.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "The AI Build-Out Is “Nowhere Close to the End,” per Bloomberg Intelligence’s Mandeep Singh. Micron’s Problem Is Pace",
+      "link": "https://www.tikr.com/blog/the-ai-build-out-is-nowhere-close-to-the-end-per-bloomberg-intelligences-mandeep-singh-microns-problem-is-pace?ref=yahoofinance&tlnk=yf-261219-q688x4cj&.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
+      "link": "https://www.fool.com/investing/2026/12/19/peter-thiel-portfolio-split-mega-cap-ai-stock-index-fund/?.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "MarketBeat Week In Review - 12/14 - 12/18",
+      "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-14-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     }
-  },
-  "garmin_updated": "2026-12-19"
+  ]
 }
