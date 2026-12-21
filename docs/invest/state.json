@@ -1,11 +1,11 @@
 {
   "last_prices": {
     "BTC": {
-      "price": 45879.0,
+      "price": 45133.0,
       "ccy": "USD",
-      "price_eur": 42963.0,
+      "price_eur": 42201.0,
       "src": "coingecko",
-      "at": "2026-12-21T09:22+02:00"
+      "at": "2026-12-21T19:07+02:00"
     },
     "ETC": {
       "price": 5.96,
@@ -22,64 +22,64 @@
       "at": "2026-11-26T06:29+02:00"
     },
     "EXI2": {
-      "price": 113.24,
+      "price": 114.300003,
       "ccy": "EUR",
-      "price_eur": 113.24,
+      "price_eur": 114.300003,
       "src": "yfinance",
-      "at": "2026-12-21T09:22+02:00"
+      "at": "2026-12-21T19:07+02:00"
     },
     "MRVL": {
-      "price": 175.199997,
+      "price": 171.455002,
       "ccy": "USD",
-      "price_eur": 164.094108,
+      "price_eur": 160.347716,
       "src": "yfinance",
-      "at": "2026-12-21T09:22+02:00"
+      "at": "2026-12-21T19:07+02:00"
     },
     "DFEN": {
-      "price": 55.6,
+      "price": 57.16,
       "ccy": "EUR",
-      "price_eur": 55.6,
+      "price_eur": 57.16,
       "src": "yfinance",
-      "at": "2026-12-21T09:22+02:00"
+      "at": "2026-12-21T19:07+02:00"
     },
     "NVDA": {
-      "price": 141.220001,
+      "price": 141.639999,
       "ccy": "USD",
-      "price_eur": 132.268096,
+      "price_eur": 132.464204,
       "src": "yfinance",
-      "at": "2026-12-21T09:22+02:00"
+      "at": "2026-12-21T19:07+02:00"
     },
     "ROBO": {
       "price": 38.92,
       "ccy": "EUR",
       "price_eur": 38.92,
       "src": "manual",
-      "at": "2026-12-21T09:22+02:00"
+      "at": "2026-12-21T19:07+02:00"
     },
     "PERSONAL": {
       "price": 327.83,
       "ccy": "EUR",
       "price_eur": 327.83,
       "src": "manual",
-      "at": "2026-12-21T09:22+02:00"
+      "at": "2026-12-21T19:07+02:00"
     },
     "CASH": {
       "price": 9.33,
       "ccy": "EUR",
       "price_eur": 9.33,
       "src": "manual",
-      "at": "2026-12-21T09:22+02:00"
+      "at": "2026-12-21T19:07+02:00"
     },
     "VWCE": {
-      "price": 169.28,
+      "price": 169.779999,
       "ccy": "EUR",
-      "price_eur": 169.28,
+      "price_eur": 169.779999,
       "src": "yfinance",
-      "at": "2026-12-21T09:22+02:00"
+      "at": "2026-12-21T19:07+02:00"
     }
   },
-  "last_eurusd": 1.06768,
-  "last_hour_logged": "2026-12-21 09",
+  "last_eurusd": 1.06927,
+  "last_hour_logged": "2026-12-21 19",
   "alert_state": {
     "ETC": "buy",
     "NVDA": "buy",
