@@ -1,11 +1,11 @@
 {
   "last_prices": {
     "BTC": {
-      "price": 45912.0,
+      "price": 45879.0,
       "ccy": "USD",
-      "price_eur": 42967.0,
+      "price_eur": 42963.0,
       "src": "coingecko",
-      "at": "2026-12-21T03:19+02:00"
+      "at": "2026-12-21T09:22+02:00"
     },
     "ETC": {
       "price": 5.96,
@@ -26,60 +26,60 @@
       "ccy": "EUR",
       "price_eur": 113.24,
       "src": "yfinance",
-      "at": "2026-12-21T03:19+02:00"
+      "at": "2026-12-21T09:22+02:00"
     },
     "MRVL": {
       "price": 175.199997,
       "ccy": "USD",
-      "price_eur": 163.957436,
+      "price_eur": 164.094108,
       "src": "yfinance",
-      "at": "2026-12-21T03:19+02:00"
+      "at": "2026-12-21T09:22+02:00"
     },
     "DFEN": {
       "price": 55.6,
       "ccy": "EUR",
       "price_eur": 55.6,
       "src": "yfinance",
-      "at": "2026-12-21T03:19+02:00"
+      "at": "2026-12-21T09:22+02:00"
     },
     "NVDA": {
       "price": 141.220001,
       "ccy": "USD",
-      "price_eur": 132.157932,
+      "price_eur": 132.268096,
       "src": "yfinance",
-      "at": "2026-12-21T03:19+02:00"
+      "at": "2026-12-21T09:22+02:00"
     },
     "ROBO": {
       "price": 38.92,
       "ccy": "EUR",
       "price_eur": 38.92,
       "src": "manual",
-      "at": "2026-12-21T03:19+02:00"
+      "at": "2026-12-21T09:22+02:00"
     },
     "PERSONAL": {
       "price": 327.83,
       "ccy": "EUR",
       "price_eur": 327.83,
       "src": "manual",
-      "at": "2026-12-21T03:19+02:00"
+      "at": "2026-12-21T09:22+02:00"
     },
     "CASH": {
       "price": 9.33,
       "ccy": "EUR",
       "price_eur": 9.33,
       "src": "manual",
-      "at": "2026-12-21T03:19+02:00"
+      "at": "2026-12-21T09:22+02:00"
     },
     "VWCE": {
       "price": 169.28,
       "ccy": "EUR",
       "price_eur": 169.28,
       "src": "yfinance",
-      "at": "2026-12-21T03:19+02:00"
+      "at": "2026-12-21T09:22+02:00"
     }
   },
-  "last_eurusd": 1.06857,
-  "last_hour_logged": "2026-12-21 03",
+  "last_eurusd": 1.06768,
+  "last_hour_logged": "2026-12-21 09",
   "alert_state": {
     "ETC": "buy",
     "NVDA": "buy",
@@ -103,7 +103,7 @@
   "pnl_band": 3,
   "last_weekly": "2026-W51",
   "last_daily_report": "2026-12-20",
-  "last_morning": "2026-12-20",
+  "last_morning": "2026-12-21",
   "plan": {
     "zones": {
       "NVDA": "sl"
