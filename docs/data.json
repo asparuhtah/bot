@@ -340,5 +340,226 @@
         "NVDA"
       ]
     }
-  ]
+  ],
+  "garmin": {
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "steps": 6182,
+      "resting_hr": 49,
+      "body_battery": 76,
+      "avg_stress": 10,
+      "sleep": {
+        "total_min": 514,
+        "deep_min": 101,
+        "light_min": 314,
+        "rem_min": 99,
+        "awake_min": 45,
+        "score": 87,
+        "start": 1797892620000,
+        "end": 1797926160000
+      },
+      "activities": [
+        {
+          "type": "hiit",
+          "name": "HIIT",
+          "start": "2026-12-22 12:00:04",
+          "duration_s": 4163,
+          "distance_m": 0.0,
+          "calories": 510,
+          "avg_hr": 129,
+          "max_hr": 193,
+          "avg_speed": 0.0
+        }
+      ]
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "steps": 7006,
+      "resting_hr": 58,
+      "body_battery": 39,
+      "avg_stress": 39,
+      "sleep": {
+        "total_min": 420,
+        "deep_min": 134,
+        "light_min": 279,
+        "rem_min": 7,
+        "awake_min": 181,
+        "score": 36,
+        "start": 1797823500000,
+        "end": 1797859560000
+      },
+      "activities": [
+        {
+          "type": "open_water_swimming",
+          "name": "Open Water Swimming",
+          "start": "2026-12-21 17:26:57",
+          "duration_s": 4092,
+          "distance_m": 1560.0,
+          "calories": 320,
+          "avg_hr": 76,
+          "max_hr": 76,
+          "avg_speed": 0.38
+        },
+        {
+          "type": "strength_training",
+          "name": "Strength",
+          "start": "2026-12-21 16:53:58",
+          "duration_s": 1683,
+          "distance_m": 0.0,
+          "calories": 165,
+          "avg_hr": 109,
+          "max_hr": 137,
+          "avg_speed": 0.0
+        }
+      ]
+    },
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "steps": 22888,
+      "resting_hr": 53,
+      "body_battery": 38,
+      "avg_stress": 44,
+      "sleep": {
+        "total_min": 379,
+        "deep_min": 110,
+        "light_min": 237,
+        "rem_min": 32,
+        "awake_min": 97,
+        "score": 60,
+        "start": 1797726600000,
+        "end": 1797755160000
+      },
+      "activities": []
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "steps": 10931,
+      "resting_hr": 53,
+      "body_battery": 48,
+      "avg_stress": 48,
+      "sleep": {
+        "total_min": 274,
+        "deep_min": 71,
+        "light_min": 185,
+        "rem_min": 18,
+        "awake_min": 0,
+        "score": 56,
+        "start": 1797644940000,
+        "end": 1797661380000
+      },
+      "activities": [
+        {
+          "type": "hiit",
+          "name": "HIIT",
+          "start": "2026-12-19 17:01:26",
+          "duration_s": 4063,
+          "distance_m": 0.0,
+          "calories": 340,
+          "avg_hr": 104,
+          "max_hr": 153,
+          "avg_speed": 0.0
+        },
+        {
+          "type": "hiit",
+          "name": "HIIT",
+          "start": "2026-12-19 16:36:09",
+          "duration_s": 1454,
+          "distance_m": 0.0,
+          "calories": 147,
+          "avg_hr": 110,
+          "max_hr": 132,
+          "avg_speed": 0.0
+        }
+      ]
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "steps": 7258,
+      "resting_hr": 58,
+      "body_battery": 27,
+      "avg_stress": 42,
+      "sleep": {
+        "total_min": 385,
+        "deep_min": 97,
+        "light_min": 275,
+        "rem_min": 13,
+        "awake_min": 38,
+        "score": 58,
+        "start": 1797557220000,
+        "end": 1797582600000
+      },
+      "activities": []
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "steps": 15733,
+      "resting_hr": 56,
+      "body_battery": 15,
+      "avg_stress": 54,
+      "sleep": {
+        "total_min": 300,
+        "deep_min": 67,
+        "light_min": 233,
+        "rem_min": 0,
+        "awake_min": 28,
+        "score": 37,
+        "start": 1797471060000,
+        "end": 1797490740000
+      },
+      "activities": []
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "steps": 14839,
+      "resting_hr": 57,
+      "body_battery": 34,
+      "avg_stress": 53,
+      "sleep": {
+        "total_min": 205,
+        "deep_min": 68,
+        "light_min": 137,
+        "rem_min": 0,
+        "awake_min": 2,
+        "score": 39,
+        "start": 1797386220000,
+        "end": 1797398640000
+      },
+      "activities": [
+        {
+          "type": "hiit",
+          "name": "HIIT",
+          "start": "2026-12-16 15:02:45",
+          "duration_s": 1757,
+          "distance_m": 0.0,
+          "calories": 135,
+          "avg_hr": 99,
+          "max_hr": 145,
+          "avg_speed": 0.0
+        },
+        {
+          "type": "yoga",
+          "name": "Yoga",
+          "start": "2026-12-16 10:40:21",
+          "duration_s": 4221,
+          "distance_m": 0,
+          "calories": 341,
+          "avg_hr": 108,
+          "max_hr": 153,
+          "avg_speed": null
+        },
+        {
+          "type": "yoga",
+          "name": "Yoga",
+          "start": "2026-12-16 10:13:25",
+          "duration_s": 1560,
+          "distance_m": 0,
+          "calories": 122,
+          "avg_hr": 99,
+          "max_hr": 135,
+          "avg_speed": null
+        }
+      ]
+    }
+  },
+  "garmin_updated": "2026-12-22"
 }
