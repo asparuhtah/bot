@@ -1,52 +1,52 @@
 {
-  "updated": "2026-12-24T18:46+02:00",
-  "eurusd": 1.0704,
+  "updated": "2026-12-24T23:38+02:00",
+  "eurusd": 1.0701,
   "eurusd_src": "kraken",
   "totals": {
-    "crypto": 75.25,
-    "stocks": 386.47,
+    "crypto": 73.28,
+    "stocks": 386.07,
     "cash": 337.16,
     "invested": 494.17,
-    "value_invested": 461.72,
-    "total": 798.88,
-    "pnl": -32.45,
-    "pnl_pct": -6.57
+    "value_invested": 459.35,
+    "total": 796.51,
+    "pnl": -34.82,
+    "pnl_pct": -7.05
   },
   "plan": {
     "summary": {
-      "total": 798.88,
+      "total": 796.51,
       "buckets": {
         "safe": {
           "value": 337.16,
           "invested": 0.0,
-          "pct": 42.2,
+          "pct": 42.3,
           "target_pct": 30.0,
-          "dev_pp": 12.2
+          "dev_pp": 12.3
         },
         "core": {
           "value": 263.64,
           "invested": 254.0,
-          "pct": 33.0,
+          "pct": 33.1,
           "target_pct": 50.0,
-          "dev_pp": -17.0
+          "dev_pp": -16.9
         },
         "risky": {
-          "value": 198.08,
+          "value": 195.71,
           "invested": 240.17,
-          "pct": 24.8,
+          "pct": 24.6,
           "target_pct": 20.0,
-          "dev_pp": 4.8,
-          "drawdown_pct": -17.5
+          "dev_pp": 4.6,
+          "drawdown_pct": -18.5
         }
       }
     },
     "benchmark": {
       "since": "2026-12-01",
-      "port_value": 461.72,
+      "port_value": 459.35,
       "bench_value": 471.52,
-      "port_ret": -0.61,
+      "port_ret": -1.12,
       "bench_ret": 1.5,
-      "diff_pp": -2.11
+      "diff_pp": -2.62
     },
     "next_contribution": "2027-01-23"
   },
@@ -55,16 +55,16 @@
       "asset": "BTC",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": 49718.0,
+      "price": 48436.0,
       "ccy": "USD",
-      "price_eur": 46443.0,
+      "price_eur": 45226.0,
       "qty": 0.00162035,
-      "value_eur": 75.25,
+      "value_eur": 73.28,
       "invested_eur": 99.61,
-      "pnl_eur": -24.36,
-      "pnl_pct": -24.45,
-      "chg_day_pct": 6.32,
-      "updated": "2026-12-24T18:46+02:00",
+      "pnl_eur": -26.33,
+      "pnl_pct": -26.43,
+      "chg_day_pct": 3.58,
+      "updated": "2026-12-24T23:38+02:00",
       "src": "coingecko",
       "stale": false
     },
@@ -81,7 +81,7 @@
       "pnl_eur": 6.36,
       "pnl_pct": 3.88,
       "chg_day_pct": 0.0,
-      "updated": "2026-12-24T18:46+02:00",
+      "updated": "2026-12-24T23:38+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -98,7 +98,7 @@
       "pnl_eur": 4.36,
       "pnl_pct": 8.73,
       "chg_day_pct": 0.0,
-      "updated": "2026-12-24T18:46+02:00",
+      "updated": "2026-12-24T23:38+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -115,7 +115,7 @@
       "pnl_eur": -1.08,
       "pnl_pct": -2.7,
       "chg_day_pct": 0.0,
-      "updated": "2026-12-24T18:46+02:00",
+      "updated": "2026-12-24T23:38+02:00",
       "src": "manual",
       "stale": false
     },
@@ -123,16 +123,16 @@
       "asset": "NVDA",
       "name": "NVIDIA",
       "group": "stocks",
-      "price": 142.339996,
+      "price": 141.830002,
       "ccy": "USD",
-      "price_eur": 132.983292,
+      "price_eur": 132.534063,
       "qty": 0.35179452,
-      "value_eur": 46.78,
+      "value_eur": 46.62,
       "invested_eur": 68.54,
-      "pnl_eur": -21.76,
-      "pnl_pct": -31.74,
-      "chg_day_pct": 4.13,
-      "updated": "2026-12-24T18:46+02:00",
+      "pnl_eur": -21.92,
+      "pnl_pct": -31.97,
+      "chg_day_pct": 3.76,
+      "updated": "2026-12-24T23:38+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -140,16 +140,16 @@
       "asset": "MRVL",
       "name": "Marvell",
       "group": "stocks",
-      "price": 162.179993,
+      "price": 160.610001,
       "ccy": "USD",
-      "price_eur": 151.519108,
+      "price_eur": 150.083167,
       "qty": 0.16745366,
-      "value_eur": 25.37,
+      "value_eur": 25.13,
       "invested_eur": 22.02,
-      "pnl_eur": 3.35,
-      "pnl_pct": 15.22,
-      "chg_day_pct": 1.15,
-      "updated": "2026-12-24T18:46+02:00",
+      "pnl_eur": 3.11,
+      "pnl_pct": 14.13,
+      "chg_day_pct": 0.17,
+      "updated": "2026-12-24T23:38+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -166,7 +166,7 @@
       "pnl_eur": 0.68,
       "pnl_pct": 1.35,
       "chg_day_pct": 0.0,
-      "updated": "2026-12-24T18:46+02:00",
+      "updated": "2026-12-24T23:38+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -183,7 +183,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "chg_day_pct": 0.0,
-      "updated": "2026-12-24T18:46+02:00",
+      "updated": "2026-12-24T23:38+02:00",
       "src": "manual",
       "stale": false
     },
@@ -200,7 +200,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "chg_day_pct": 0.0,
-      "updated": "2026-12-24T18:46+02:00",
+      "updated": "2026-12-24T23:38+02:00",
       "src": "manual",
       "stale": false
     }
