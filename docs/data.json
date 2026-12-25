@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-24T14:34:38.430480+00:00",
-  "eurUsd": 1.0704,
+  "lastUpdated": "2026-12-25T14:27:54.476152+00:00",
+  "eurUsd": 1.0689,
   "prices": {
-    "BTC-USD": 45035.0,
+    "BTC-USD": 46343.0,
     "ETC-USD": 4.7,
-    "FLR-USD": 0.003731,
+    "FLR-USD": 0.003766,
     "EXI2.DE": 109.52,
-    "MRVL": 176.270553,
+    "MRVL": 176.517916,
     "DFEN.DE": 55.03,
-    "NVDA": 190.405456,
+    "NVDA": 190.672654,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 340.94,
-    "pnl": -57.73,
-    "pnlPct": -14.48
+    "totalCurrent": 343.22,
+    "pnl": -55.45,
+    "pnlPct": -13.91
   },
   "history": [
-    {
-      "date": "2026-11-22",
-      "total": 357.92,
-      "pnl": -40.75,
-      "pct": -10.22
-    },
     {
       "date": "2026-11-23",
       "total": 362.27,
@@ -197,335 +191,154 @@
       "total": 340.94,
       "pnl": -57.73,
       "pct": -14.48
+    },
+    {
+      "date": "2026-12-25",
+      "total": 343.22,
+      "pnl": -55.45,
+      "pct": -13.91
     }
   ],
   "news": [
     {
-      "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
-      "link": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-      "link": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-nvidia-ceo-jensen-huang-out-and-mohamed-el-erian-says-he-should-stop-talking-133253716.html?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-      "link": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "‘Broadcom Is a Natural Winner as NVIDIA’s Reign Fades,’ Says Michael Burry. The Stock Is Up 28% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in AVGO",
-      "link": "https://247wallst.com/investing/2026/12/24/broadcom-is-a-natural-winner-as-nvidias-reign-fades-says-michael-burry-the-stock-is-up-28-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-avgo/?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Former Nvidia customer Megaspeed to be charged in Singapore",
-      "link": "https://finance.yahoo.com/technology/articles/former-nvidia-customer-megaspeed-charged-140310928.html?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
-      "link": "https://www.tikr.com/blog/spacexs-moat-is-100x-the-nvidia-moat-per-sequoias-shaun-maguire-yet-spacex-reportedly-is-nvidias-biggest-buyer?ref=yahoofinance&tlnk=yf-261224-6j5r659c&.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027",
-      "link": "https://www.fool.com/investing/2026/12/24/ai-infrastructure-sell-off-the-3-best-chip-stocks-to-buy-with-usd15-000-for-2027/?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stronger-profit-shield-against-134143661.html?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
-      "link": "https://www.fool.com/investing/2026/12/24/alphabet-has-one-of-the-cheapest-ai-valuations-in-big-tech-heres-what-the-market-is-missing/?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "“Just Two Stocks,” Micron and Nvidia, Drive About Half of Expected S&P Earnings Growth, Sonders Says. Index Funds Ride Them",
-      "link": "https://www.tikr.com/blog/just-two-stocks-micron-and-nvidia-drive-about-half-of-expected-sp-earnings-growth-sonders-says-index-funds-ride-them?ref=yahoofinance&tlnk=yf-261224-79vmrg7c&.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "China Curbs Are “Economically Irrelevant for Nvidia at Worst,” per Gavin Baker. It Will Sell Every Rubin It Can Make",
-      "link": "https://www.tikr.com/blog/china-curbs-are-economically-irrelevant-for-nvidia-at-worst-per-gavin-baker-it-will-sell-every-rubin-it-can-make?ref=yahoofinance&tlnk=yf-261224-4543jp4j&.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-      "link": "https://www.tikr.com/blog/coreweave-has-a-spacex-problem-same-1-7-gw-today-250-billion-of-nvidia-chips-reportedly-coming?ref=yahoofinance&tlnk=yf-261224-xjgxv3jf&.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "‘What can I say, I got had’: Jim Cramer admits he was duped by Jensen Huang, says the move now is to ‘get out of Nvidia’",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/got-had-jim-cramer-admits-130000323.html?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
-      "link": "https://247wallst.com/investing/2026/12/24/this-chip-stock-could-benefit-as-ai-moves-beyond-the-data-center/?.tsrc=rss",
-      "date": "2026-12-24",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-25": {
+      "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+      "link": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html?.tsrc=rss",
       "date": "2026-12-25",
-      "steps": 0,
-      "resting_hr": null,
-      "body_battery": null,
-      "avg_stress": null,
-      "sleep": {
-        "total_min": 0,
-        "deep_min": 0,
-        "light_min": 0,
-        "rem_min": 0,
-        "awake_min": 0,
-        "score": null,
-        "start": null,
-        "end": null
-      },
-      "activities": []
-    },
-    "2026-12-24": {
-      "date": "2026-12-24",
-      "steps": 0,
-      "resting_hr": null,
-      "body_battery": null,
-      "avg_stress": null,
-      "sleep": {
-        "total_min": 0,
-        "deep_min": 0,
-        "light_min": 0,
-        "rem_min": 0,
-        "awake_min": 0,
-        "score": null,
-        "start": null,
-        "end": null
-      },
-      "activities": []
-    },
-    "2026-12-23": {
-      "date": "2026-12-23",
-      "steps": 13181,
-      "resting_hr": 52,
-      "body_battery": 54,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 394,
-        "deep_min": 81,
-        "light_min": 263,
-        "rem_min": 50,
-        "awake_min": 122,
-        "score": 37,
-        "start": 1797981000000,
-        "end": 1798011960000
-      },
-      "activities": []
-    },
-    "2026-12-22": {
-      "date": "2026-12-22",
-      "steps": 11618,
-      "resting_hr": 49,
-      "body_battery": 76,
-      "avg_stress": 37,
-      "sleep": {
-        "total_min": 514,
-        "deep_min": 101,
-        "light_min": 314,
-        "rem_min": 99,
-        "awake_min": 45,
-        "score": 87,
-        "start": 1797892620000,
-        "end": 1797926160000
-      },
-      "activities": [
-        {
-          "type": "hiit",
-          "name": "HIIT",
-          "start": "2026-12-22 12:00:04",
-          "duration_s": 4163,
-          "distance_m": 0.0,
-          "calories": 510,
-          "avg_hr": 129,
-          "max_hr": 193,
-          "avg_speed": 0.0
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-21": {
-      "date": "2026-12-21",
-      "steps": 7006,
-      "resting_hr": 58,
-      "body_battery": 39,
-      "avg_stress": 39,
-      "sleep": {
-        "total_min": 420,
-        "deep_min": 134,
-        "light_min": 279,
-        "rem_min": 7,
-        "awake_min": 181,
-        "score": 36,
-        "start": 1797823500000,
-        "end": 1797859560000
-      },
-      "activities": [
-        {
-          "type": "open_water_swimming",
-          "name": "Open Water Swimming",
-          "start": "2026-12-21 17:26:57",
-          "duration_s": 4092,
-          "distance_m": 1560.0,
-          "calories": 320,
-          "avg_hr": 76,
-          "max_hr": 76,
-          "avg_speed": 0.38
-        },
-        {
-          "type": "strength_training",
-          "name": "Strength",
-          "start": "2026-12-21 16:53:58",
-          "duration_s": 1683,
-          "distance_m": 0.0,
-          "calories": 165,
-          "avg_hr": 109,
-          "max_hr": 137,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+      "link": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/?.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-20": {
-      "date": "2026-12-20",
-      "steps": 22888,
-      "resting_hr": 53,
-      "body_battery": 38,
-      "avg_stress": 44,
-      "sleep": {
-        "total_min": 379,
-        "deep_min": 110,
-        "light_min": 237,
-        "rem_min": 32,
-        "awake_min": 97,
-        "score": 60,
-        "start": 1797726600000,
-        "end": 1797755160000
-      },
-      "activities": []
+    {
+      "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market",
+      "link": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/?.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-19": {
-      "date": "2026-12-19",
-      "steps": 10931,
-      "resting_hr": 53,
-      "body_battery": 48,
-      "avg_stress": 48,
-      "sleep": {
-        "total_min": 274,
-        "deep_min": 71,
-        "light_min": 185,
-        "rem_min": 18,
-        "awake_min": 0,
-        "score": 56,
-        "start": 1797644940000,
-        "end": 1797661380000
-      },
-      "activities": [
-        {
-          "type": "hiit",
-          "name": "HIIT",
-          "start": "2026-12-19 17:01:26",
-          "duration_s": 4063,
-          "distance_m": 0.0,
-          "calories": 340,
-          "avg_hr": 104,
-          "max_hr": 153,
-          "avg_speed": 0.0
-        },
-        {
-          "type": "hiit",
-          "name": "HIIT",
-          "start": "2026-12-19 16:36:09",
-          "duration_s": 1454,
-          "distance_m": 0.0,
-          "calories": 147,
-          "avg_hr": 110,
-          "max_hr": 132,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "SpaceX’s GPU “Payback Period Is So Short” Its Chips Pay for Themselves in a Year, per Travis Kalanick. What’s the Catch?",
+      "link": "https://www.tikr.com/blog/spacexs-gpu-payback-period-is-so-short-its-chips-pay-for-themselves-in-a-year-per-travis-kalanick-whats-the-catch?ref=yahoofinance&tlnk=yf-261225-j657q5vg&.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
+      "link": "https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/?.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
+      "link": "https://www.fool.com/investing/2026/12/25/2-bargain-artificial-intelligence-ai-chip-stocks-to-load-up-on-before-2027/?.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending",
+      "link": "https://www.tikr.com/blog/opinion-a-capex-slowdown-is-enough-to-send-the-stocks-down-another-25-nvidia-holders-need-hyperscalers-to-keep-spending?ref=yahoofinance&tlnk=yf-261225-jc345c79&.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now",
+      "link": "https://www.marketbeat.com/articles/the-biggest-ai-opportunity-since-2023-may-be-in-healthcare-3-stocks-to-watch-now/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
+      "link": "https://247wallst.com/investing/2026/12/25/marvell-still-down-38-over-3-months-despite-recent-rebound-keybanc-analyst-expects-120-gains-within-12-months/?.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
+      "link": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/?.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
+      "link": "https://www.fool.com/investing/2026/12/25/1-unstoppable-cryptocurrency-to-buy-before-it-soars-even-higher/?.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+      "link": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/?.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+      "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch",
+      "link": "https://www.fool.com/investing/2026/12/25/robinhood-retail-investors-picked-favorite-stock-for-2027-its-historically-cheap-but-has-enormous-catch/?.tsrc=rss",
+      "date": "2026-12-25",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     }
-  },
-  "garmin_updated": "2026-12-25"
+  ]
 }
