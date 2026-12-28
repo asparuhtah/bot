@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-27T14:09:17.764061+00:00",
-  "eurUsd": 1.0693,
+  "lastUpdated": "2026-12-28T17:26:10.402714+00:00",
+  "eurUsd": 1.0664,
   "prices": {
-    "BTC-USD": 46332.0,
-    "ETC-USD": 4.57,
-    "FLR-USD": 0.003699,
+    "BTC-USD": 45578.0,
+    "ETC-USD": 4.36,
+    "FLR-USD": 0.003596,
     "EXI2.DE": 109.52,
-    "MRVL": 176.451884,
+    "MRVL": 176.931733,
     "DFEN.DE": 55.03,
-    "NVDA": 190.601328,
+    "NVDA": 191.119655,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 342.28,
-    "pnl": -56.39,
-    "pnlPct": -14.14
+    "totalCurrent": 339.95,
+    "pnl": -58.72,
+    "pnlPct": -14.73
   },
   "history": [
-    {
-      "date": "2026-11-25",
-      "total": 357.12,
-      "pnl": -41.55,
-      "pct": -10.42
-    },
     {
       "date": "2026-11-26",
       "total": 359.46,
@@ -197,289 +191,154 @@
       "total": 342.28,
       "pnl": -56.39,
       "pct": -14.14
+    },
+    {
+      "date": "2026-12-28",
+      "total": 339.95,
+      "pnl": -58.72,
+      "pct": -14.73
     }
   ],
   "news": [
     {
-      "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
-      "link": "https://www.fool.com/investing/2026/12/27/1-artificial-intelligence-ai-stock-that-could-be-worth-more-than-nvidia-5-years-from-now/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/27/a-25-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Should You Buy Nvidia Stock Right Now?",
-      "link": "https://www.fool.com/investing/2026/12/27/should-you-buy-nvidia-stock-right-now/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
-      "link": "https://www.fool.com/investing/2026/12/27/worried-about-a-recession-2-dividend-stocks-investors-can-count-on-no-matter-what-2027-brings/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave",
-      "link": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
-      "link": "https://www.fool.com/investing/2026/12/27/nvidia-vs-anthropic-usd10000-investment-stock-worth-more-by-year-end-2027/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
-      "link": "https://www.fool.com/investing/2026/12/27/if-you-buy-nvidia-today-here-s-what-it-needs-to-do-to-double-your-money-in-2027/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
-      "link": "https://www.fool.com/investing/2026/12/27/nvidia-stock-has-a-history-of-big-january-price-swings-here-s-what-to-expect-for-2027/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.",
-      "link": "https://www.fool.com/investing/2026/12/27/nvidia-stock-is-closing-out-a-losing-year-here-s-where-i-think-it-will-be-in-3-years/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
-      "link": "https://www.fool.com/investing/2026/12/27/the-last-time-nvidia-was-this-far-below-its-high-it-took-6-months-to-recover-here-s-what-that-could-mean-for-2027/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Prediction: This Overlooked Growth Stock Will Double by the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/27/prediction-this-overlooked-growth-stock-will-double-end-2027/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "3 Top Stocks to Buy in 2027 and Hold for Decades",
-      "link": "https://www.fool.com/investing/2026/12/27/3-top-stocks-to-buy-in-2027-and-hold-for-decades/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
-      "link": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-nasdaqgs-skhy-unveils-120730896.html?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
-      "link": "https://www.fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy/?.tsrc=rss",
-      "date": "2026-12-27",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-28": {
+      "title": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
+      "link": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss",
       "date": "2026-12-28",
-      "steps": 0,
-      "resting_hr": null,
-      "body_battery": null,
-      "avg_stress": null,
-      "sleep": {
-        "total_min": 0,
-        "deep_min": 0,
-        "light_min": 0,
-        "rem_min": 0,
-        "awake_min": 0,
-        "score": null,
-        "start": null,
-        "end": null
-      },
-      "activities": []
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-27": {
-      "date": "2026-12-27",
-      "steps": 516,
-      "resting_hr": 49,
-      "body_battery": 87,
-      "avg_stress": 9,
-      "sleep": {
-        "total_min": 544,
-        "deep_min": 111,
-        "light_min": 380,
-        "rem_min": 53,
-        "awake_min": 49,
-        "score": 75,
-        "start": 1798322460000,
-        "end": 1798358040000
-      },
-      "activities": []
+    {
+      "title": "Chip stocks are booming, but are they predictable?",
+      "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-26": {
-      "date": "2026-12-26",
-      "steps": 23246,
-      "resting_hr": 60,
-      "body_battery": 11,
-      "avg_stress": 50,
-      "sleep": {
-        "total_min": 184,
-        "deep_min": 63,
-        "light_min": 121,
-        "rem_min": 0,
-        "awake_min": 21,
-        "score": 25,
-        "start": 1798254420000,
-        "end": 1798266720000
-      },
-      "activities": []
+    {
+      "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+      "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-25": {
-      "date": "2026-12-25",
-      "steps": 12644,
-      "resting_hr": 52,
-      "body_battery": 71,
-      "avg_stress": 40,
-      "sleep": {
-        "total_min": 416,
-        "deep_min": 92,
-        "light_min": 299,
-        "rem_min": 25,
-        "awake_min": 3,
-        "score": 71,
-        "start": 1798155960000,
-        "end": 1798181100000
-      },
-      "activities": []
+    {
+      "title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
+      "link": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-24": {
-      "date": "2026-12-24",
-      "steps": 12132,
-      "resting_hr": 70,
-      "body_battery": 12,
-      "avg_stress": 59,
-      "sleep": {
-        "total_min": 294,
-        "deep_min": 73,
-        "light_min": 221,
-        "rem_min": 0,
-        "awake_min": 43,
-        "score": 34,
-        "start": 1798079460000,
-        "end": 1798099680000
-      },
-      "activities": []
+    {
+      "title": "If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation",
+      "link": "https://www.fool.com/investing/2026/12/28/if-the-us-enters-a-recession-in-2027-this-is-my-top-etf-recommendation/?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-23": {
-      "date": "2026-12-23",
-      "steps": 13181,
-      "resting_hr": 52,
-      "body_battery": 54,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 394,
-        "deep_min": 81,
-        "light_min": 263,
-        "rem_min": 50,
-        "awake_min": 122,
-        "score": 37,
-        "start": 1797981000000,
-        "end": 1798011960000
-      },
-      "activities": []
+    {
+      "title": "Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-22": {
-      "date": "2026-12-22",
-      "steps": 11618,
-      "resting_hr": 49,
-      "body_battery": 76,
-      "avg_stress": 37,
-      "sleep": {
-        "total_min": 514,
-        "deep_min": 101,
-        "light_min": 314,
-        "rem_min": 99,
-        "awake_min": 45,
-        "score": 87,
-        "start": 1797892620000,
-        "end": 1797926160000
-      },
-      "activities": [
-        {
-          "type": "hiit",
-          "name": "HIIT",
-          "start": "2026-12-22 12:00:04",
-          "duration_s": 4163,
-          "distance_m": 0.0,
-          "calories": 510,
-          "avg_hr": 129,
-          "max_hr": 193,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "Stocks under pressure from strikes on Cuba, US chip export ban",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "SpaceX Chip Buildout to Drive Nvidia's 2027 Upside, Wedbush Says",
+      "link": "https://finance.yahoo.com/technology/articles/spacex-chip-buildout-drive-nvidia-165324525.html?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why XRP Is Falling Today",
+      "link": "https://www.fool.com/investing/2026/12/28/why-xrp-is-falling-today/?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia Stock Is Down 24%. Sell By Dec 31?",
+      "link": "https://www.trefis.com/stock/nvda/articles/638053/nvidia-stock-is-down-24-sell-by-dec-31/2026-12-28?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed",
+      "link": "https://www.trefis.com/stock/spy/articles/638899/3-things-to-watch-this-week-a-5-600-nvidia-tax-break-taiwan-and-the-fed/2026-12-28?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
+      "link": "https://247wallst.com/investing/2026/12/28/forget-palantir-and-nvidia-comfort-systems-beat-every-sp-500-stock-over-5-years/?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
+      "link": "https://www.fool.com/investing/2026/12/28/prediction-this-will-be-the-top-performing-ai-semiconductor-stock-in-2027/?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks",
+      "link": "https://www.fool.com/investing/2026/12/28/warren-buffetts-playbook-for-stock-market-crashes-how-to-apply-it-to-ai-stocks/?.tsrc=rss",
+      "date": "2026-12-28",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     }
-  },
-  "garmin_updated": "2026-12-28"
+  ]
 }
