@@ -340,5 +340,134 @@
         "NVDA"
       ]
     }
-  ]
+  ],
+  "garmin": {
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "steps": 0,
+      "resting_hr": null,
+      "body_battery": null,
+      "avg_stress": null,
+      "sleep": {
+        "total_min": 0,
+        "deep_min": 0,
+        "light_min": 0,
+        "rem_min": 0,
+        "awake_min": 0,
+        "score": null,
+        "start": null,
+        "end": null
+      },
+      "activities": []
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "steps": 0,
+      "resting_hr": null,
+      "body_battery": null,
+      "avg_stress": null,
+      "sleep": {
+        "total_min": 0,
+        "deep_min": 0,
+        "light_min": 0,
+        "rem_min": 0,
+        "awake_min": 0,
+        "score": null,
+        "start": null,
+        "end": null
+      },
+      "activities": []
+    },
+    "2026-12-27": {
+      "date": "2026-12-27",
+      "steps": 516,
+      "resting_hr": 49,
+      "body_battery": 87,
+      "avg_stress": 9,
+      "sleep": {
+        "total_min": 544,
+        "deep_min": 111,
+        "light_min": 380,
+        "rem_min": 53,
+        "awake_min": 49,
+        "score": 75,
+        "start": 1798322460000,
+        "end": 1798358040000
+      },
+      "activities": []
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "steps": 23246,
+      "resting_hr": 60,
+      "body_battery": 11,
+      "avg_stress": 50,
+      "sleep": {
+        "total_min": 184,
+        "deep_min": 63,
+        "light_min": 121,
+        "rem_min": 0,
+        "awake_min": 21,
+        "score": 25,
+        "start": 1798254420000,
+        "end": 1798266720000
+      },
+      "activities": []
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "steps": 12644,
+      "resting_hr": 52,
+      "body_battery": 71,
+      "avg_stress": 40,
+      "sleep": {
+        "total_min": 416,
+        "deep_min": 92,
+        "light_min": 299,
+        "rem_min": 25,
+        "awake_min": 3,
+        "score": 71,
+        "start": 1798155960000,
+        "end": 1798181100000
+      },
+      "activities": []
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "steps": 12132,
+      "resting_hr": 70,
+      "body_battery": 12,
+      "avg_stress": 59,
+      "sleep": {
+        "total_min": 294,
+        "deep_min": 73,
+        "light_min": 221,
+        "rem_min": 0,
+        "awake_min": 43,
+        "score": 34,
+        "start": 1798079460000,
+        "end": 1798099680000
+      },
+      "activities": []
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "steps": 13181,
+      "resting_hr": 52,
+      "body_battery": 54,
+      "avg_stress": 52,
+      "sleep": {
+        "total_min": 394,
+        "deep_min": 81,
+        "light_min": 263,
+        "rem_min": 50,
+        "awake_min": 122,
+        "score": 37,
+        "start": 1797981000000,
+        "end": 1798011960000
+      },
+      "activities": []
+    }
+  },
+  "garmin_updated": "2026-12-29"
 }
