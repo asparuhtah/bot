@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-29T02:38+02:00",
-  "eurusd": 1.0673,
+  "updated": "2026-12-29T09:43+02:00",
+  "eurusd": 1.0667,
   "eurusd_src": "kraken",
   "totals": {
-    "crypto": 74.43,
-    "stocks": 388.0,
+    "crypto": 73.97,
+    "stocks": 388.05,
     "cash": 337.16,
     "invested": 494.17,
-    "value_invested": 462.43,
-    "total": 799.59,
-    "pnl": -31.74,
-    "pnl_pct": -6.42
+    "value_invested": 462.02,
+    "total": 799.18,
+    "pnl": -32.15,
+    "pnl_pct": -6.51
   },
   "plan": {
     "summary": {
-      "total": 799.59,
+      "total": 799.18,
       "buckets": {
         "safe": {
           "value": 337.16,
@@ -31,22 +31,22 @@
           "dev_pp": -16.8
         },
         "risky": {
-          "value": 197.06,
+          "value": 196.65,
           "invested": 240.17,
           "pct": 24.6,
           "target_pct": 20.0,
           "dev_pp": 4.6,
-          "drawdown_pct": -17.9
+          "drawdown_pct": -18.1
         }
       }
     },
     "benchmark": {
       "since": "2026-12-01",
-      "port_value": 462.43,
+      "port_value": 462.02,
       "bench_value": 475.01,
-      "port_ret": -0.46,
+      "port_ret": -0.54,
       "bench_ret": 2.25,
-      "diff_pp": -2.71
+      "diff_pp": -2.8
     },
     "next_contribution": "2027-01-23"
   },
@@ -55,16 +55,16 @@
       "asset": "BTC",
       "name": "Bitcoin",
       "group": "crypto",
-      "price": 49031.0,
+      "price": 48701.0,
       "ccy": "USD",
-      "price_eur": 45935.0,
+      "price_eur": 45649.0,
       "qty": 0.00162035,
-      "value_eur": 74.43,
+      "value_eur": 73.97,
       "invested_eur": 99.61,
-      "pnl_eur": -25.18,
-      "pnl_pct": -25.28,
-      "chg_day_pct": 1.12,
-      "updated": "2026-12-29T02:38+02:00",
+      "pnl_eur": -25.64,
+      "pnl_pct": -25.74,
+      "chg_day_pct": 0.44,
+      "updated": "2026-12-29T09:43+02:00",
       "src": "coingecko",
       "stale": false
     },
@@ -81,7 +81,7 @@
       "pnl_eur": 7.62,
       "pnl_pct": 4.65,
       "chg_day_pct": 0.12,
-      "updated": "2026-12-29T02:38+02:00",
+      "updated": "2026-12-29T09:43+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -98,7 +98,7 @@
       "pnl_eur": 4.83,
       "pnl_pct": 9.66,
       "chg_day_pct": 0.05,
-      "updated": "2026-12-29T02:38+02:00",
+      "updated": "2026-12-29T09:43+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -115,7 +115,7 @@
       "pnl_eur": -1.08,
       "pnl_pct": -2.7,
       "chg_day_pct": 0.0,
-      "updated": "2026-12-29T02:38+02:00",
+      "updated": "2026-12-29T09:43+02:00",
       "src": "manual",
       "stale": false
     },
@@ -125,14 +125,14 @@
       "group": "stocks",
       "price": 141.850006,
       "ccy": "USD",
-      "price_eur": 132.902978,
+      "price_eur": 132.985212,
       "qty": 0.35179452,
-      "value_eur": 46.75,
+      "value_eur": 46.78,
       "invested_eur": 68.54,
-      "pnl_eur": -21.79,
-      "pnl_pct": -31.79,
+      "pnl_eur": -21.76,
+      "pnl_pct": -31.74,
       "chg_day_pct": 1.33,
-      "updated": "2026-12-29T02:38+02:00",
+      "updated": "2026-12-29T09:43+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -142,14 +142,14 @@
       "group": "stocks",
       "price": 161.910004,
       "ccy": "USD",
-      "price_eur": 151.697714,
+      "price_eur": 151.791577,
       "qty": 0.16745366,
-      "value_eur": 25.4,
+      "value_eur": 25.42,
       "invested_eur": 22.02,
-      "pnl_eur": 3.38,
-      "pnl_pct": 15.36,
+      "pnl_eur": 3.4,
+      "pnl_pct": 15.43,
       "chg_day_pct": 2.45,
-      "updated": "2026-12-29T02:38+02:00",
+      "updated": "2026-12-29T09:43+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -166,7 +166,7 @@
       "pnl_eur": 0.48,
       "pnl_pct": 0.97,
       "chg_day_pct": -0.28,
-      "updated": "2026-12-29T02:38+02:00",
+      "updated": "2026-12-29T09:43+02:00",
       "src": "yfinance",
       "stale": false
     },
@@ -183,7 +183,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "chg_day_pct": 0.0,
-      "updated": "2026-12-29T02:38+02:00",
+      "updated": "2026-12-29T09:43+02:00",
       "src": "manual",
       "stale": false
     },
@@ -200,7 +200,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "chg_day_pct": 0.0,
-      "updated": "2026-12-29T02:38+02:00",
+      "updated": "2026-12-29T09:43+02:00",
       "src": "manual",
       "stale": false
     }
