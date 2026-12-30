@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-29T15:33:42.830727+00:00",
-  "eurUsd": 1.0673,
+  "lastUpdated": "2026-12-30T14:50:06.613102+00:00",
+  "eurUsd": 1.0612,
   "prices": {
-    "BTC-USD": 45130.0,
-    "ETC-USD": 4.36,
+    "BTC-USD": 45963.0,
+    "ETC-USD": 4.44,
     "FLR-USD": 0.003506,
     "EXI2.DE": 109.52,
-    "MRVL": 176.782535,
+    "MRVL": 177.798718,
     "DFEN.DE": 55.03,
-    "NVDA": 190.958493,
+    "NVDA": 192.056163,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 339.13,
-    "pnl": -59.54,
-    "pnlPct": -14.93
+    "totalCurrent": 341.67,
+    "pnl": -57.0,
+    "pnlPct": -14.3
   },
   "history": [
-    {
-      "date": "2026-11-27",
-      "total": 358.78,
-      "pnl": -39.89,
-      "pct": -10.01
-    },
     {
       "date": "2026-11-28",
       "total": 357.32,
@@ -197,277 +191,154 @@
       "total": 339.13,
       "pnl": -59.54,
       "pct": -14.93
+    },
+    {
+      "date": "2026-12-30",
+      "total": 341.67,
+      "pnl": -57.0,
+      "pct": -14.3
     }
   ],
   "news": [
     {
-      "title": "Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?",
-      "link": "https://finance.yahoo.com/video/did-elon-musk-just-unlock-a-secret-weapon-for-spacex-in-the-ai-arms-race-150534994.html?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "The Best AI Stock to Buy Right Now With $1,000 (Hint: It's Down More Than 40%)",
-      "link": "https://www.fool.com/investing/2026/12/29/the-best-ai-stock-to-buy-right-now-with-usd1-000-hint-it-s-down-more-than-40/?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "“$44 Billion of Nvidia Data Center Revenue” Is at Risk, per Jefferies. Is the Dip a Trap?",
-      "link": "https://www.tikr.com/blog/44-billion-of-nvidia-data-center-revenue-is-at-risk-per-jefferies-is-the-dip-a-trap?ref=yahoofinance&tlnk=yf-261229-876w5677&.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
-      "link": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Michael Burry Warns AI Spending Could Peak in 2027",
-      "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-warns-ai-spending-145804549.html?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers",
-      "link": "https://finance.yahoo.com/video/ionq-join-p-midcap-400-143014607.html?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Musk pushes back on report of special treatment from Nvidia",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104124/musk-pushes-back-on-report-of-special-treatment-from-nvidia-1104124.html?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "NVDA: Jensen Huang Gifts a Massive 933,000 Nvidia Shares",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-jensen-huang-gifts-massive-142753597.html?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-      "link": "https://247wallst.com/investing/2026/12/29/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-14/?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "CBRS Cloud Business Fuels Revenue Growth: Can It Outpace INTC & NVDA?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/cbrs-cloud-business-fuels-revenue-141400836.html?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?",
-      "link": "https://www.tikr.com/blog/astera-labs-is-down-58-from-its-june-high-what-will-it-take-to-get-back-to-490?ref=yahoofinance&tlnk=yf-261229-jffgr2xm&.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "TSMC Stock Is Having Its Worst Quarter Since 2002, Worse Than 2008",
-      "link": "https://247wallst.com/investing/2026/12/29/tsmc-stock-is-having-its-worst-quarter-since-2002-worse-than-2008/?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Wall Street Sees 167% Upside for SanDisk Despite Chip Trade Risks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-167-upside-145242092.html?.tsrc=rss",
-      "date": "2026-12-29",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-30": {
+      "title": "In a record year for inflows, who were 2026's biggest ETF winners?",
+      "link": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html?.tsrc=rss",
       "date": "2026-12-30",
-      "steps": 4200,
-      "resting_hr": 57,
-      "body_battery": 20,
-      "avg_stress": 46,
-      "sleep": {
-        "total_min": 241,
-        "deep_min": 25,
-        "light_min": 206,
-        "rem_min": 10,
-        "awake_min": 140,
-        "score": 25,
-        "start": 1798591680000,
-        "end": 1798614540000
-      },
-      "activities": []
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-29": {
-      "date": "2026-12-29",
-      "steps": 9283,
-      "resting_hr": 49,
-      "body_battery": 91,
-      "avg_stress": 37,
-      "sleep": {
-        "total_min": 530,
-        "deep_min": 94,
-        "light_min": 374,
-        "rem_min": 62,
-        "awake_min": 5,
-        "score": 85,
-        "start": 1798499040000,
-        "end": 1798531140000
-      },
-      "activities": []
+    {
+      "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+      "link": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-28": {
-      "date": "2026-12-28",
-      "steps": 8336,
-      "resting_hr": 63,
-      "body_battery": 13,
-      "avg_stress": 53,
-      "sleep": {
-        "total_min": 258,
-        "deep_min": 84,
-        "light_min": 174,
-        "rem_min": 0,
-        "awake_min": 16,
-        "score": 34,
-        "start": 1798441500000,
-        "end": 1798457940000
-      },
-      "activities": []
+    {
+      "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+      "link": "https://www.proactiveinvestors.com/companies/news/1104146/cathie-wood-s-ark-boosts-tsmc-stake-while-halving-nvidia-holding-1104146.html?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-27": {
-      "date": "2026-12-27",
-      "steps": 17976,
-      "resting_hr": 49,
-      "body_battery": 87,
-      "avg_stress": 33,
-      "sleep": {
-        "total_min": 544,
-        "deep_min": 111,
-        "light_min": 380,
-        "rem_min": 53,
-        "awake_min": 49,
-        "score": 75,
-        "start": 1798322460000,
-        "end": 1798358040000
-      },
-      "activities": []
+    {
+      "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.",
+      "link": "https://www.fool.com/investing/2026/12/30/nvidia-stock-could-double-next-year-here-s-why-i-still-wouldn-t-buy-it/?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-26": {
-      "date": "2026-12-26",
-      "steps": 23246,
-      "resting_hr": 60,
-      "body_battery": 11,
-      "avg_stress": 50,
-      "sleep": {
-        "total_min": 184,
-        "deep_min": 63,
-        "light_min": 121,
-        "rem_min": 0,
-        "awake_min": 21,
-        "score": 25,
-        "start": 1798254420000,
-        "end": 1798266720000
-      },
-      "activities": []
+    {
+      "title": "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
+      "link": "https://247wallst.com/investing/2026/12/30/that-could-be-very-bad-for-anthropic-says-ed-yardeni-the-stock-has-soared-67-in-a-month-heres-the-new-threat-he-sees/?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-25": {
-      "date": "2026-12-25",
-      "steps": 12644,
-      "resting_hr": 52,
-      "body_battery": 71,
-      "avg_stress": 40,
-      "sleep": {
-        "total_min": 416,
-        "deep_min": 92,
-        "light_min": 299,
-        "rem_min": 25,
-        "awake_min": 3,
-        "score": 71,
-        "start": 1798155960000,
-        "end": 1798181100000
-      },
-      "activities": []
+    {
+      "title": "‘You Can’t Put the Genie Back in the Bottle,’ Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
+      "link": "https://247wallst.com/investing/2026/12/30/you-cant-put-the-genie-back-in-the-bottle-says-dan-ives-nvidia-is-down-24-this-year-as-megaspeed-questions-linger-before-ces/?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-24": {
-      "date": "2026-12-24",
-      "steps": 12132,
-      "resting_hr": 70,
-      "body_battery": 12,
-      "avg_stress": 59,
-      "sleep": {
-        "total_min": 294,
-        "deep_min": 73,
-        "light_min": 221,
-        "rem_min": 0,
-        "awake_min": 43,
-        "score": 34,
-        "start": 1798079460000,
-        "end": 1798099680000
-      },
-      "activities": []
+    {
+      "title": "Opinion: AI Will Create Companies “Bigger Than Apple, Bigger Than NVIDIA.” Today’s Giants Aren’t Guaranteed to Stay on Top",
+      "link": "https://www.tikr.com/blog/opinion-ai-will-create-companies-bigger-than-apple-bigger-than-nvidia-todays-giants-arent-guaranteed-to-stay-on-top?ref=yahoofinance&tlnk=yf-261230-xw64hxpr&.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Opinion: Chips Grow “6 to 10 Percent Above Nominal GDP With Higher Margins,” per Adam Parker. Time to Buy Nvidia?",
+      "link": "https://www.tikr.com/blog/opinion-chips-grow-6-to-10-percent-above-nominal-gdp-with-higher-margins-per-adam-parker-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261230-wmxgjq64&.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown",
+      "link": "https://www.fool.com/investing/2026/12/30/if-you-d-put-usd10-000-into-bitcoin-and-the-s-and-p-500-five-years-ago-only-one-bet-would-have-grown/?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
+      "link": "https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why Marvell Technology (MRVL) Doubters Were Wrong Before A 84% Gain",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-marvell-technology-mrvl-doubters-120833598.html?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Could Rivian Stock Set You Up for Life Now That the R2 Is Its Best Seller?",
+      "link": "https://www.fool.com/investing/2026/12/30/could-rivian-stock-set-you-up-for-life-now-that-the-r2-is-its-best-seller/?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Prediction: This Magnificent Seven Stock Will Beat the Market in 2027",
+      "link": "https://www.fool.com/investing/2026/12/30/prediction-this-magnificent-seven-stock-will-beat-the-market-in-2027/?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Could Anthropic Stock Hit $1,000? Dan Ives Didn’t Say No",
+      "link": "https://247wallst.com/investing/2026/12/30/could-anthropic-stock-hit-1000-dan-ives-didnt-say-no/?.tsrc=rss",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     }
-  },
-  "garmin_updated": "2026-12-30"
+  ]
 }
