@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2026-12-30T14:50:06.613102+00:00",
-  "eurUsd": 1.0612,
+  "lastUpdated": "2026-12-31T15:00:17.401049+00:00",
+  "eurUsd": 1.0571,
   "prices": {
-    "BTC-USD": 45963.0,
-    "ETC-USD": 4.44,
-    "FLR-USD": 0.003506,
+    "BTC-USD": 47830.0,
+    "ETC-USD": 4.57,
+    "FLR-USD": 0.003513,
     "EXI2.DE": 109.52,
-    "MRVL": 177.798718,
+    "MRVL": 178.488317,
     "DFEN.DE": 55.03,
-    "NVDA": 192.056163,
+    "NVDA": 192.80106,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 341.67,
-    "pnl": -57.0,
-    "pnlPct": -14.3
+    "totalCurrent": 346.01,
+    "pnl": -52.66,
+    "pnlPct": -13.21
   },
   "history": [
-    {
-      "date": "2026-11-28",
-      "total": 357.32,
-      "pnl": -41.35,
-      "pct": -10.37
-    },
     {
       "date": "2026-11-29",
       "total": 358.14,
@@ -197,312 +191,154 @@
       "total": 341.67,
       "pnl": -57.0,
       "pct": -14.3
+    },
+    {
+      "date": "2026-12-31",
+      "total": 346.01,
+      "pnl": -52.66,
+      "pct": -13.21
     }
   ],
   "news": [
     {
-      "title": "In a record year for inflows, who were 2026's biggest ETF winners?",
-      "link": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-      "link": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104146/cathie-wood-s-ark-boosts-tsmc-stake-while-halving-nvidia-holding-1104146.html?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.",
-      "link": "https://www.fool.com/investing/2026/12/30/nvidia-stock-could-double-next-year-here-s-why-i-still-wouldn-t-buy-it/?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
-      "link": "https://247wallst.com/investing/2026/12/30/that-could-be-very-bad-for-anthropic-says-ed-yardeni-the-stock-has-soared-67-in-a-month-heres-the-new-threat-he-sees/?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "‘You Can’t Put the Genie Back in the Bottle,’ Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
-      "link": "https://247wallst.com/investing/2026/12/30/you-cant-put-the-genie-back-in-the-bottle-says-dan-ives-nvidia-is-down-24-this-year-as-megaspeed-questions-linger-before-ces/?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Opinion: AI Will Create Companies “Bigger Than Apple, Bigger Than NVIDIA.” Today’s Giants Aren’t Guaranteed to Stay on Top",
-      "link": "https://www.tikr.com/blog/opinion-ai-will-create-companies-bigger-than-apple-bigger-than-nvidia-todays-giants-arent-guaranteed-to-stay-on-top?ref=yahoofinance&tlnk=yf-261230-xw64hxpr&.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Opinion: Chips Grow “6 to 10 Percent Above Nominal GDP With Higher Margins,” per Adam Parker. Time to Buy Nvidia?",
-      "link": "https://www.tikr.com/blog/opinion-chips-grow-6-to-10-percent-above-nominal-gdp-with-higher-margins-per-adam-parker-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261230-wmxgjq64&.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown",
-      "link": "https://www.fool.com/investing/2026/12/30/if-you-d-put-usd10-000-into-bitcoin-and-the-s-and-p-500-five-years-ago-only-one-bet-would-have-grown/?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
-      "link": "https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Why Marvell Technology (MRVL) Doubters Were Wrong Before A 84% Gain",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-marvell-technology-mrvl-doubters-120833598.html?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Could Rivian Stock Set You Up for Life Now That the R2 Is Its Best Seller?",
-      "link": "https://www.fool.com/investing/2026/12/30/could-rivian-stock-set-you-up-for-life-now-that-the-r2-is-its-best-seller/?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Prediction: This Magnificent Seven Stock Will Beat the Market in 2027",
-      "link": "https://www.fool.com/investing/2026/12/30/prediction-this-magnificent-seven-stock-will-beat-the-market-in-2027/?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Could Anthropic Stock Hit $1,000? Dan Ives Didn’t Say No",
-      "link": "https://247wallst.com/investing/2026/12/30/could-anthropic-stock-hit-1000-dan-ives-didnt-say-no/?.tsrc=rss",
-      "date": "2026-12-30",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2026-12-31": {
+      "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+      "link": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html?.tsrc=rss",
       "date": "2026-12-31",
-      "steps": 3421,
-      "resting_hr": 53,
-      "body_battery": 53,
-      "avg_stress": 34,
-      "sleep": {
-        "total_min": 445,
-        "deep_min": 101,
-        "light_min": 293,
-        "rem_min": 51,
-        "awake_min": 104,
-        "score": 67,
-        "start": 1798666800000,
-        "end": 1798699740000
-      },
-      "activities": [
-        {
-          "type": "backcountry_snowboarding",
-          "name": "Backcountry Snowboarding",
-          "start": "2026-12-31 12:13:29",
-          "duration_s": 4097,
-          "distance_m": 0.0,
-          "calories": 353,
-          "avg_hr": 108,
-          "max_hr": 149,
-          "avg_speed": 0.0
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-30": {
-      "date": "2026-12-30",
-      "steps": 14094,
-      "resting_hr": 57,
-      "body_battery": 20,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 241,
-        "deep_min": 25,
-        "light_min": 206,
-        "rem_min": 10,
-        "awake_min": 140,
-        "score": 25,
-        "start": 1798591680000,
-        "end": 1798614540000
-      },
-      "activities": [
-        {
-          "type": "hiit",
-          "name": "HIIT",
-          "start": "2026-12-30 16:42:52",
-          "duration_s": 5063,
-          "distance_m": 0.0,
-          "calories": 395,
-          "avg_hr": 105,
-          "max_hr": 158,
-          "avg_speed": 0.0
-        },
-        {
-          "type": "open_water_swimming",
-          "name": "Open Water Swimming",
-          "start": "2026-12-30 14:43:16",
-          "duration_s": 6926,
-          "distance_m": 201.0,
-          "calories": 41,
-          "avg_hr": null,
-          "max_hr": null,
-          "avg_speed": 0.03
-        }
+    {
+      "title": "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector",
+      "link": "https://uk.finance.yahoo.com/news/ftse-100-beats-wall-street-143352592.html?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-29": {
-      "date": "2026-12-29",
-      "steps": 9283,
-      "resting_hr": 49,
-      "body_battery": 91,
-      "avg_stress": 37,
-      "sleep": {
-        "total_min": 530,
-        "deep_min": 94,
-        "light_min": 374,
-        "rem_min": 62,
-        "awake_min": 5,
-        "score": 85,
-        "start": 1798499040000,
-        "end": 1798531140000
-      },
-      "activities": []
+    {
+      "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
+      "link": "https://www.fool.com/investing/2026/12/31/wall-street-thinks-nvidia-will-hit-usd233-in-2027-i-think-it-will-go-far-higher/?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-28": {
-      "date": "2026-12-28",
-      "steps": 8336,
-      "resting_hr": 63,
-      "body_battery": 13,
-      "avg_stress": 53,
-      "sleep": {
-        "total_min": 258,
-        "deep_min": 84,
-        "light_min": 174,
-        "rem_min": 0,
-        "awake_min": 16,
-        "score": 34,
-        "start": 1798441500000,
-        "end": 1798457940000
-      },
-      "activities": []
+    {
+      "title": "Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590?",
+      "link": "https://www.tikr.com/blog/dell-is-down-40-from-its-september-high-what-will-it-take-to-get-back-to-590?ref=yahoofinance&tlnk=yf-261231-qx3mjmqw&.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-27": {
-      "date": "2026-12-27",
-      "steps": 17976,
-      "resting_hr": 49,
-      "body_battery": 87,
-      "avg_stress": 33,
-      "sleep": {
-        "total_min": 544,
-        "deep_min": 111,
-        "light_min": 380,
-        "rem_min": 53,
-        "awake_min": 49,
-        "score": 75,
-        "start": 1798322460000,
-        "end": 1798358040000
-      },
-      "activities": []
+    {
+      "title": "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet",
+      "link": "https://www.tikr.com/blog/amazon-is-raising-the-rent-on-nvidias-b200-again-the-gpu-glut-isnt-here-yet?ref=yahoofinance&tlnk=yf-261231-754g2p37&.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-26": {
-      "date": "2026-12-26",
-      "steps": 23246,
-      "resting_hr": 60,
-      "body_battery": 11,
-      "avg_stress": 50,
-      "sleep": {
-        "total_min": 184,
-        "deep_min": 63,
-        "light_min": 121,
-        "rem_min": 0,
-        "awake_min": 21,
-        "score": 25,
-        "start": 1798254420000,
-        "end": 1798266720000
-      },
-      "activities": []
+    {
+      "title": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
+      "link": "https://247wallst.com/investing/2026/12/31/super-micro-lawsuit-claims-an-nvidia-inspector-was-paid-off-to-pass-data-centers/?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-25": {
-      "date": "2026-12-25",
-      "steps": 12644,
-      "resting_hr": 52,
-      "body_battery": 71,
-      "avg_stress": 40,
-      "sleep": {
-        "total_min": 416,
-        "deep_min": 92,
-        "light_min": 299,
-        "rem_min": 25,
-        "awake_min": 3,
-        "score": 71,
-        "start": 1798155960000,
-        "end": 1798181100000
-      },
-      "activities": []
+    {
+      "title": "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
+      "link": "https://www.fool.com/investing/2026/12/31/prediction-this-is-what-a-usd5-000-investment-in-nvidia-right-now-could-be-worth-by-the-end-of-2027-in-a-best-case-and-worst-case-scenario/?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "2 Stocks That Are Better Buys Than Nvidia Right Now",
+      "link": "https://www.fool.com/investing/2026/12/31/2-stocks-that-are-better-buys-than-nvidia-right-now/?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Options Price A $10,000 Marvell Stake To Swing Thousands",
+      "link": "https://www.trefis.com/stock/mrvl/articles/640723/options-price-a-10-000-marvell-stake-to-swing-thousands/2026-12-31?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case",
+      "link": "https://247wallst.com/investing/2026/12/31/nvidia-stock-at-400-or-150-heres-the-bull-and-bear-case/?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Opinion: AI Faces “a Very Rough Start to the New Year,” per Dan Niles. Nvidia Holders Shouldn’t Rush to Buy",
+      "link": "https://www.tikr.com/blog/opinion-ai-faces-a-very-rough-start-to-the-new-year-per-dan-niles-nvidia-holders-shouldnt-rush-to-buy?ref=yahoofinance&tlnk=yf-261231-6f9rw9v6&.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?",
+      "link": "https://247wallst.com/investing/2026/12/31/palantir-stock-has-nearly-doubled-from-its-june-low-time-to-take-profits/?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Missed Fortinet (FTNT)'s 176% Run? Here Is What Holders Saw",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/missed-fortinet-ftnt-176-run-130840205.html?.tsrc=rss",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     }
-  },
-  "garmin_updated": "2026-12-31"
+  ]
 }
