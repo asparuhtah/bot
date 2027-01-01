@@ -340,5 +340,180 @@
         "NVDA"
       ]
     }
-  ]
+  ],
+  "garmin": {
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "steps": 6411,
+      "resting_hr": 59,
+      "body_battery": 37,
+      "avg_stress": 35,
+      "sleep": {
+        "total_min": 326,
+        "deep_min": 73,
+        "light_min": 237,
+        "rem_min": 16,
+        "awake_min": 11,
+        "score": 59,
+        "start": 1798766820000,
+        "end": 1798787040000
+      },
+      "activities": []
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "steps": 8316,
+      "resting_hr": 53,
+      "body_battery": 53,
+      "avg_stress": 52,
+      "sleep": {
+        "total_min": 445,
+        "deep_min": 101,
+        "light_min": 293,
+        "rem_min": 51,
+        "awake_min": 104,
+        "score": 67,
+        "start": 1798666800000,
+        "end": 1798699740000
+      },
+      "activities": [
+        {
+          "type": "yoga",
+          "name": "Yoga",
+          "start": "2026-12-31 16:28:34",
+          "duration_s": 1266,
+          "distance_m": 0,
+          "calories": 130,
+          "avg_hr": 110,
+          "max_hr": 134,
+          "avg_speed": null
+        },
+        {
+          "type": "backcountry_snowboarding",
+          "name": "Backcountry Snowboarding",
+          "start": "2026-12-31 12:13:29",
+          "duration_s": 4097,
+          "distance_m": 0.0,
+          "calories": 353,
+          "avg_hr": 108,
+          "max_hr": 149,
+          "avg_speed": 0.0
+        }
+      ]
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "steps": 14094,
+      "resting_hr": 57,
+      "body_battery": 20,
+      "avg_stress": 52,
+      "sleep": {
+        "total_min": 241,
+        "deep_min": 25,
+        "light_min": 206,
+        "rem_min": 10,
+        "awake_min": 140,
+        "score": 25,
+        "start": 1798591680000,
+        "end": 1798614540000
+      },
+      "activities": [
+        {
+          "type": "hiit",
+          "name": "HIIT",
+          "start": "2026-12-30 16:42:52",
+          "duration_s": 5063,
+          "distance_m": 0.0,
+          "calories": 395,
+          "avg_hr": 105,
+          "max_hr": 158,
+          "avg_speed": 0.0
+        },
+        {
+          "type": "open_water_swimming",
+          "name": "Open Water Swimming",
+          "start": "2026-12-30 14:43:16",
+          "duration_s": 6926,
+          "distance_m": 201.0,
+          "calories": 41,
+          "avg_hr": null,
+          "max_hr": null,
+          "avg_speed": 0.03
+        }
+      ]
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "steps": 9283,
+      "resting_hr": 49,
+      "body_battery": 91,
+      "avg_stress": 37,
+      "sleep": {
+        "total_min": 530,
+        "deep_min": 94,
+        "light_min": 374,
+        "rem_min": 62,
+        "awake_min": 5,
+        "score": 85,
+        "start": 1798499040000,
+        "end": 1798531140000
+      },
+      "activities": []
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "steps": 8336,
+      "resting_hr": 63,
+      "body_battery": 13,
+      "avg_stress": 53,
+      "sleep": {
+        "total_min": 258,
+        "deep_min": 84,
+        "light_min": 174,
+        "rem_min": 0,
+        "awake_min": 16,
+        "score": 34,
+        "start": 1798441500000,
+        "end": 1798457940000
+      },
+      "activities": []
+    },
+    "2026-12-27": {
+      "date": "2026-12-27",
+      "steps": 17976,
+      "resting_hr": 49,
+      "body_battery": 87,
+      "avg_stress": 33,
+      "sleep": {
+        "total_min": 544,
+        "deep_min": 111,
+        "light_min": 380,
+        "rem_min": 53,
+        "awake_min": 49,
+        "score": 75,
+        "start": 1798322460000,
+        "end": 1798358040000
+      },
+      "activities": []
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "steps": 23246,
+      "resting_hr": 60,
+      "body_battery": 11,
+      "avg_stress": 50,
+      "sleep": {
+        "total_min": 184,
+        "deep_min": 63,
+        "light_min": 121,
+        "rem_min": 0,
+        "awake_min": 21,
+        "score": 25,
+        "start": 1798254420000,
+        "end": 1798266720000
+      },
+      "activities": []
+    }
+  },
+  "garmin_updated": "2027-01-01"
 }
