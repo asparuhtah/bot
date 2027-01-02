@@ -1,29 +1,23 @@
 {
-  "lastUpdated": "2027-01-01T15:30:29.768481+00:00",
-  "eurUsd": 1.0525,
+  "lastUpdated": "2027-01-02T14:12:59.383777+00:00",
+  "eurUsd": 1.0523,
   "prices": {
-    "BTC-USD": 46405.0,
-    "ETC-USD": 4.49,
-    "FLR-USD": 0.003487,
+    "BTC-USD": 44289.0,
+    "ETC-USD": 4.21,
+    "FLR-USD": 0.003357,
     "EXI2.DE": 109.52,
-    "MRVL": 179.268409,
+    "MRVL": 179.30248,
     "DFEN.DE": 55.03,
-    "NVDA": 193.643705,
+    "NVDA": 193.680509,
     "ROBO": 23.37
   },
   "portfolio": {
     "totalInvested": 398.67,
-    "totalCurrent": 343.66,
-    "pnl": -55.01,
-    "pnlPct": -13.8
+    "totalCurrent": 338.36,
+    "pnl": -60.31,
+    "pnlPct": -15.13
   },
   "history": [
-    {
-      "date": "2026-11-30",
-      "total": 355.72,
-      "pnl": -42.95,
-      "pct": -10.77
-    },
     {
       "date": "2026-12-02",
       "total": 359.26,
@@ -197,347 +191,154 @@
       "total": 343.66,
       "pnl": -55.01,
       "pct": -13.8
+    },
+    {
+      "date": "2027-01-02",
+      "total": 338.36,
+      "pnl": -60.31,
+      "pct": -15.13
     }
   ],
   "news": [
     {
-      "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman",
-      "link": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8&.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-      "link": "https://247wallst.com/investing/2027/01/01/nvidia-is-at-9-3-times-forward-earnings-and-wall-street-is-losing-interest/?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
-      "link": "https://247wallst.com/investing/2027/01/01/a-congressman-on-the-panel-investigating-nvidia-just-sold-nvidia-stock/?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "AI Compute Demand Outpaces Supply “by About 50% Annually.” That’s Great News for Nvidia",
-      "link": "https://www.tikr.com/blog/ai-compute-demand-outpaces-supply-by-about-50-annually-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-xphhrf7f&.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Worried About a 2027 Crash? This Medtech Giant Has Raised Its Dividend for 49 Straight Years.",
-      "link": "https://www.fool.com/investing/2027/01/01/worried-about-a-2027-crash-this-medtech-giant-has-raised-its-dividend-for-49-straight-years/?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Is Trending Stock Marvell Technology, Inc. (MRVL) a Buy Now?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-marvell-technology-inc-130006071.html?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
-      "link": "https://www.trefis.com/stock/nvda/articles/640688/own-nvidia-its-recovery-waits-on-trust-not-rates/2026-12-31?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
-      "link": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Opinion: “Three to Four Trillion” Is Going to Be Spent on AI Infrastructure, per Dan Ives. Time to Buy Nvidia?",
-      "link": "https://www.tikr.com/blog/opinion-three-to-four-trillion-is-going-to-be-spent-on-ai-infrastructure-per-dan-ives-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-270101-wcw2rgx5&.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
-      "link": "https://247wallst.com/investing/2027/01/01/nvidia-has-lost-nearly-26-this-year-anyone-investing-in-the-stock-should-circle-jan-15/?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December",
-      "link": "https://247wallst.com/investing/2027/01/01/cathie-woods-ark-kept-adding-taiwan-semiconductor-shares-in-late-2026-tsm-stock-jumped-13-for-the-year-then-slid-7-in-december/?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
-      "link": "https://www.fool.com/investing/2027/01/01/heres-what-10000-split-across-lockheed-martin-rtx-and-northrop-grumman-could-be-worth-by-2035/?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "If You’d Invested $10,000 in This Rare Earth Stock 3 Years Ago, You’d Have $21,300 Today. Here’s What’s Next.",
-      "link": "https://www.fool.com/investing/2027/01/01/if-you-d-invested-usd10-000-in-this-rare-earth-stock-3-years-ago-you-d-have-usd21-300-today-here-s-what-s-next/?.tsrc=rss",
-      "date": "2027-01-01",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "MRVL",
-        "NVDA"
-      ]
-    }
-  ],
-  "garmin": {
-    "2027-01-02": {
+      "title": "The stock market's biggest blind spot could be geopolitics, not AI",
+      "link": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-blind-spot-could-be-geopolitics-not-ai-130000653.html?.tsrc=rss",
       "date": "2027-01-02",
-      "steps": 1939,
-      "resting_hr": 55,
-      "body_battery": 45,
-      "avg_stress": 36,
-      "sleep": {
-        "total_min": 436,
-        "deep_min": 102,
-        "light_min": 275,
-        "rem_min": 59,
-        "awake_min": 52,
-        "score": 51,
-        "start": 1798846320000,
-        "end": 1798875600000
-      },
-      "activities": [
-        {
-          "type": "backcountry_snowboarding",
-          "name": "Backcountry Snowboarding",
-          "start": "2027-01-02 11:00:04",
-          "duration_s": 6806,
-          "distance_m": 0.0,
-          "calories": 705,
-          "avg_hr": 124,
-          "max_hr": 155,
-          "avg_speed": 0.0
-        }
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2027-01-01": {
-      "date": "2027-01-01",
-      "steps": 17395,
-      "resting_hr": 59,
-      "body_battery": 39,
-      "avg_stress": 44,
-      "sleep": {
-        "total_min": 326,
-        "deep_min": 73,
-        "light_min": 237,
-        "rem_min": 16,
-        "awake_min": 11,
-        "score": 59,
-        "start": 1798766820000,
-        "end": 1798787040000
-      },
-      "activities": [
-        {
-          "type": "open_water_swimming",
-          "name": "Open Water Swimming",
-          "start": "2027-01-01 17:08:45",
-          "duration_s": 3327,
-          "distance_m": 502.0,
-          "calories": 103,
-          "avg_hr": 87,
-          "max_hr": 87,
-          "avg_speed": 0.15
-        }
+    {
+      "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-a-10-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-31": {
-      "date": "2026-12-31",
-      "steps": 8316,
-      "resting_hr": 53,
-      "body_battery": 53,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 445,
-        "deep_min": 101,
-        "light_min": 293,
-        "rem_min": 51,
-        "awake_min": 104,
-        "score": 67,
-        "start": 1798666800000,
-        "end": 1798699740000
-      },
-      "activities": [
-        {
-          "type": "yoga",
-          "name": "Yoga",
-          "start": "2026-12-31 16:28:34",
-          "duration_s": 1266,
-          "distance_m": 0,
-          "calories": 130,
-          "avg_hr": 110,
-          "max_hr": 134,
-          "avg_speed": null
-        },
-        {
-          "type": "backcountry_snowboarding",
-          "name": "Backcountry Snowboarding",
-          "start": "2026-12-31 12:13:29",
-          "duration_s": 4097,
-          "distance_m": 0.0,
-          "calories": 353,
-          "avg_hr": 108,
-          "max_hr": 149,
-          "avg_speed": 0.0
-        }
+    {
+      "title": "Breakfast News: Themes to Watch in 2027",
+      "link": "https://www.fool.com/investing/breakfast-news/2027/01/02/breakfast-news/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-30": {
-      "date": "2026-12-30",
-      "steps": 14094,
-      "resting_hr": 57,
-      "body_battery": 20,
-      "avg_stress": 52,
-      "sleep": {
-        "total_min": 241,
-        "deep_min": 25,
-        "light_min": 206,
-        "rem_min": 10,
-        "awake_min": 140,
-        "score": 25,
-        "start": 1798591680000,
-        "end": 1798614540000
-      },
-      "activities": [
-        {
-          "type": "hiit",
-          "name": "HIIT",
-          "start": "2026-12-30 16:42:52",
-          "duration_s": 5063,
-          "distance_m": 0.0,
-          "calories": 395,
-          "avg_hr": 105,
-          "max_hr": 158,
-          "avg_speed": 0.0
-        },
-        {
-          "type": "open_water_swimming",
-          "name": "Open Water Swimming",
-          "start": "2026-12-30 14:43:16",
-          "duration_s": 6926,
-          "distance_m": 201.0,
-          "calories": 41,
-          "avg_hr": null,
-          "max_hr": null,
-          "avg_speed": 0.03
-        }
+    {
+      "title": "The Bond Market Did Something in 2026 It Hadn’t Done Since 1994. Here’s What It Could Mean for Stocks in 2027.",
+      "link": "https://www.fool.com/investing/2027/01/02/the-bond-market-did-something-in-2026-it-hadn-t-done-since-1994-here-s-what-it-could-mean-for-stocks-in-2027/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
       ]
     },
-    "2026-12-29": {
-      "date": "2026-12-29",
-      "steps": 9283,
-      "resting_hr": 49,
-      "body_battery": 91,
-      "avg_stress": 37,
-      "sleep": {
-        "total_min": 530,
-        "deep_min": 94,
-        "light_min": 374,
-        "rem_min": 62,
-        "awake_min": 5,
-        "score": 85,
-        "start": 1798499040000,
-        "end": 1798531140000
-      },
-      "activities": []
+    {
+      "title": "2 Cybersecurity Stocks That Might be Better Buys Than CrowdStrike and Palo Alto Networks in 2027",
+      "link": "https://www.fool.com/investing/2027/01/02/2-cybersecurity-stocks-better-buys-crowdstrike-palo-alto-networks-2027/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-28": {
-      "date": "2026-12-28",
-      "steps": 8336,
-      "resting_hr": 63,
-      "body_battery": 13,
-      "avg_stress": 53,
-      "sleep": {
-        "total_min": 258,
-        "deep_min": 84,
-        "light_min": 174,
-        "rem_min": 0,
-        "awake_min": 16,
-        "score": 34,
-        "start": 1798441500000,
-        "end": 1798457940000
-      },
-      "activities": []
+    {
+      "title": "Japan Doubles Down on a New International Space Station",
+      "link": "https://www.fool.com/investing/2027/01/02/japan-doubles-down-on-a-new-international-space-station/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     },
-    "2026-12-27": {
-      "date": "2026-12-27",
-      "steps": 17976,
-      "resting_hr": 49,
-      "body_battery": 87,
-      "avg_stress": 33,
-      "sleep": {
-        "total_min": 544,
-        "deep_min": 111,
-        "light_min": 380,
-        "rem_min": 53,
-        "awake_min": 49,
-        "score": 75,
-        "start": 1798322460000,
-        "end": 1798358040000
-      },
-      "activities": []
+    {
+      "title": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell",
+      "link": "https://www.fool.com/investing/2027/01/02/2-reasons-to-buy-nvidia-stock-in-the-new-year-and-1-reason-to-sell/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+      "link": "https://www.fool.com/investing/2027/01/02/nvidia-stock-investors-got-great-news-wall-street/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "CoreWeave Has Nearly $11 Billion of Debt Coming Due in 2027",
+      "link": "https://247wallst.com/investing/2027/01/02/coreweave-has-nearly-11-billion-of-debt-coming-due-in-2027/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Only About 1 in 8 Families Has Claimed Their Kids' Free SpaceX Shares. Here's What 2 Shares Could Be Worth in 18 Years.",
+      "link": "https://www.fool.com/investing/2027/01/02/only-about-1-in-8-families-has-claimed-their-kids-free-spacex-shares-heres-what-2-shares-could-be-worth-in-18-years/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "MP Materials at $42: Buy Now, or Wait for a Better Price?",
+      "link": "https://www.fool.com/investing/2027/01/02/mp-materials-at-42-buy-now-or-wait-for-a-better-price/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Celestica Fell 24% in 2026 While Arista Networks Rose 74%: Which Is the Better Buy?",
+      "link": "https://www.tikr.com/blog/celestica-fell-23-in-2026-while-arista-networks-rose-78-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-rqqm2w2w&.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "SoFi Stock Trades at About 14 Times Its Own 2027 Earnings Forecast. Is It a Buy?",
+      "link": "https://www.fool.com/investing/2027/01/02/sofi-stock-trades-at-about-14-times-its-own-2027-earnings-forecast-is-it-a-buy/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Prediction: This Is When Amazon Stock Will Hit $500 a Share",
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-this-is-when-amazon-stock-will-hit-usd500-a-share/?.tsrc=rss",
+      "date": "2027-01-02",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MRVL",
+        "NVDA"
+      ]
     }
-  },
-  "garmin_updated": "2027-01-02"
+  ]
 }
